@@ -1,4 +1,4 @@
-﻿uid,status,category,emoji,title,start,end,timezone,location,url,notes,recurrence,exceptions,geo
+uid,status,category,emoji,title,start,end,timezone,location,url,notes,recurrence,exceptions,geo
 2C15F2FC-CCDD-4DF4-B332-BA02A66CA295,approved,Football,⚽,Match OL/OM,2016-01-24 21:00,2016-01-24 23:30,Europe/Paris,Stade des lumières,,,,,
 D773AD46-06B1-4AB7-A184-91EC7C48044B,approved,Sport,🏅,50th Super Bowl,2016-02-08 00:35,2016-02-08 04:00,Europe/Paris,,,,,,
 81B4751E-CCE9-45DD-AB87-13CF6D03E253,approved,Hockey,🏒,Hockey,2016-02-20 20:00,2016-02-20 22:30,Europe/Paris,Patinoire pôle sud,,"� de finales
@@ -5348,9 +5348,9 @@ hockey-che-d1-2026-j11-cholet,approved,Hockey,🏒🐘,J11 · Cholet 🆚 Chamb�
 🕗 Coup d'envoi indicatif 20h00 (heure de Paris, à confirmer)
 🆚 Adversaire : Cholet
 📺 Diffusion : HockeyFrance.TV (direct et replay)",,,
-wtt-mixed-team-world-cup-2026@wtt,approved,Tennis de table,🌍,ITTF Mixed Team World Cup 2026 — Chengdu,2026-11-29,2026-12-06,Europe/Paris,Chengdu,,"Compétition : ITTF Mixed Team World Cup
-Lieu : Chengdu, Chine
-Note : Prélude aux WTT Finals. Réunit les meilleures équipes mixtes du monde.",,,"30.5728,104.0668"
+ittf-mtwc-2026-fra-singapour,approved,Tennis de table,🏓,Coupe du monde mixte : France 8-1 Singapour,2026-11-29 06:00,2026-11-29 08:30,Europe/Paris,"Chengdu High-tech Zone Sports Center, Chengdu (Chine)",https://www.ittf.com/tournament/3378/ittf-mixed-team-world-cup-chengdu-2026-presented-by-china-telecom/,"Poule 1 (J1) — ITTF Mixed Team World Cup 2026.
+Format : le premier à 8 manches gagne ; mixte, simples dames/messieurs puis doubles. Équipe de France : F. et A. Lebrun, S. Gauzy, J.N. Yuan, P. Pavade, C. Lutz. Heure de Paris (Chengdu = +7 h).
+✅ Résultat : Victoire 8-1",,,"30.5800,104.0600"
 biathlon-wc-2627-kon-sprint-h-20261129@biathlon,approved,Sport,🎿🎯,Biathlon CdM · Sprint 10 km hommes — Kontiolahti,2026-11-29 13:00,2026-11-29 14:15,Europe/Paris,Kontiolahti (Finlande),https://guide-ski.fr/calendrier-biathlon-2026-2027/,"🎿 Coupe du monde de biathlon 2026-27 — Kontiolahti
 Sprint 10 km hommes
 Heure de Paris, fin estimée. Horaires susceptibles d'être modifiés par l'IBU. Diffusion : La Chaîne L'Équipe / Eurosport.
@@ -5382,6 +5382,15 @@ Coup d'envoi 16h40 GMT = 17h40 heure de Paris.
 Tags : Extérieur, Hockey sur glace, Ligue Magnus
 
 ✅ Résultat : Amiens 0-5 Grenoble",,,"49.8852,2.2795"
+ittf-mtwc-2026-fra-inde,approved,Tennis de table,🏓,Coupe du monde mixte : France 8-4 Inde,2026-11-30 05:00,2026-11-30 07:30,Europe/Paris,"Chengdu High-tech Zone Sports Center, Chengdu (Chine)",https://www.ittf.com/tournament/3378/ittf-mixed-team-world-cup-chengdu-2026-presented-by-china-telecom/,"Poule 1 (J2) — ITTF Mixed Team World Cup 2026.
+Format : le premier à 8 manches gagne ; mixte, simples dames/messieurs puis doubles. Équipe de France : F. et A. Lebrun, S. Gauzy, J.N. Yuan, P. Pavade, C. Lutz. Heure de Paris (Chengdu = +7 h).
+✅ Résultat : Victoire 8-4",,,"30.5800,104.0600"
+ittf-mtwc-2026-fra-gb,approved,Tennis de table,🏓,Coupe du monde mixte : France 8-0 Grande-Bretagne,2026-11-30 12:30,2026-11-30 15:00,Europe/Paris,"Chengdu High-tech Zone Sports Center, Chengdu (Chine)",https://www.ittf.com/tournament/3378/ittf-mixed-team-world-cup-chengdu-2026-presented-by-china-telecom/,"Poule 1 (J2) — ITTF Mixed Team World Cup 2026.
+Format : le premier à 8 manches gagne ; mixte, simples dames/messieurs puis doubles. Équipe de France : F. et A. Lebrun, S. Gauzy, J.N. Yuan, P. Pavade, C. Lutz. Heure de Paris (Chengdu = +7 h).
+✅ Résultat : Victoire 8-0",,,"30.5800,104.0600"
+ittf-mtwc-2026-fra-bresil,approved,Tennis de table,🏓,Coupe du monde mixte : France vs Brésil,2026-12-01 10:30,2026-12-01 13:00,Europe/Paris,"Chengdu High-tech Zone Sports Center, Chengdu (Chine)",https://www.ittf.com/tournament/3378/ittf-mixed-team-world-cup-chengdu-2026-presented-by-china-telecom/,"Poule 1 (J3) — ITTF Mixed Team World Cup 2026.
+Format : le premier à 8 manches gagne ; mixte, simples dames/messieurs puis doubles. Équipe de France : F. et A. Lebrun, S. Gauzy, J.N. Yuan, P. Pavade, C. Lutz. Heure de Paris (Chengdu = +7 h).
+✅ Résultat : Victoire de la France (score à confirmer)",,,"30.5800,104.0600"
 swim-wc25m-2026-20261201,approved,Sport,🏊,Natation – Mondiaux petit bassin Pékin – Finales J1 · Marchand 200 m 4 nages,2026-12-01 12:00,2026-12-01 14:30,Europe/Paris,"Water Cube, Pékin",https://sport-pulse.com/mondiaux-petit-bassin-2026-heure-chaine/,"✅ Résultat : Léon Marchand champion du monde du 200 m 4 nages en 1'46""98, nouveau record du monde (ancien : 1'48""88, 2024 ; séries 1'49""83). Maxime Grousset record de France du 50 m papillon (21""67). Moluh (5e temps des demies, 56""05) et Ndoye-Brouard qualifiés pour la finale du 100 m dos, Gastaldello pour celle du 50 m papillon.
 
 Finales en direct sur France 3, France 4 et france.tv (heure de Paris, ~12h = 19h à Pékin).
@@ -5402,6 +5411,12 @@ Finales en direct sur France 3, France 4 et france.tv (heure de Paris, ~12h = 19
 ℹ️ Horaires officiels : https://bruleursdeloups.fr/calendrier/
 ⚠️ Les horaires et dates peuvent être modifiés (diffusion TV, report). Vérifier avant de partir !
 Tags : Domicile, Hockey sur glace, Ligue Magnus",,,"45.1859,5.7360"
+ittf-mtwc-2026-fra-croatie,approved,Tennis de table,🏓,Coupe du monde mixte : France vs Croatie,2026-12-02 03:00,2026-12-02 05:30,Europe/Paris,"Chengdu High-tech Zone Sports Center, Chengdu (Chine)",https://www.ittf.com/tournament/3378/ittf-mixed-team-world-cup-chengdu-2026-presented-by-china-telecom/,"Poule 1 (J4) — ITTF Mixed Team World Cup 2026.
+Format : le premier à 8 manches gagne ; mixte, simples dames/messieurs puis doubles. Équipe de France : F. et A. Lebrun, S. Gauzy, J.N. Yuan, P. Pavade, C. Lutz. Heure de Paris (Chengdu = +7 h).
+✅ Résultat : Victoire de la France (score à confirmer)",,,"30.5800,104.0600"
+ittf-mtwc-2026-fra-chine,approved,Tennis de table,🏓,Coupe du monde mixte : France 2-8 Chine,2026-12-02 10:30,2026-12-02 13:00,Europe/Paris,"Chengdu High-tech Zone Sports Center, Chengdu (Chine)",https://www.ittf.com/tournament/3378/ittf-mixed-team-world-cup-chengdu-2026-presented-by-china-telecom/,"Poule 1 (J4) — ITTF Mixed Team World Cup 2026.
+Format : le premier à 8 manches gagne ; mixte, simples dames/messieurs puis doubles. Équipe de France : F. et A. Lebrun, S. Gauzy, J.N. Yuan, P. Pavade, C. Lutz. Heure de Paris (Chengdu = +7 h).
+✅ Résultat : Défaite 2-8 contre le double tenant du titre",,,"30.5800,104.0600"
 swim-wc25m-2026-20261202,approved,Sport,🏊,"Natation – Mondiaux petit bassin Pékin – Finales J2 · 100 m dos (Moluh, Ndoye-Brouard), 50 m pap. (Gastaldello)",2026-12-02 12:00,2026-12-02 14:30,Europe/Paris,"Water Cube, Pékin",https://sport-pulse.com/mondiaux-petit-bassin-2026-heure-chaine/,"Marchand ne nage pas. Chances : Moluh (championne d'Europe du 100 m dos), Ndoye-Brouard, Gastaldello. Résultats non vérifiés.
 
 Finales en direct sur France 3, France 4 et france.tv (heure de Paris, ~12h = 19h à Pékin).
@@ -5411,6 +5426,12 @@ hockey-che-d1-2026-j12-morzine,approved,Hockey,🏒🐘,J12 · Chambéry 🆚 Mo
 🕗 Coup d'envoi indicatif 19h30 (heure de Paris, à confirmer)
 🆚 Adversaire : Morzine
 📺 Diffusion : HockeyFrance.TV (direct et replay)",,,"45.5646,5.9178"
+ittf-mtwc-2026-fra-suede,approved,Tennis de table,🏓,Coupe du monde mixte : France 8-7 Suède,2026-12-03 03:00,2026-12-03 05:30,Europe/Paris,"Chengdu High-tech Zone Sports Center, Chengdu (Chine)",https://www.ittf.com/tournament/3378/ittf-mixed-team-world-cup-chengdu-2026-presented-by-china-telecom/,"Poule 1 (J5) — ITTF Mixed Team World Cup 2026.
+Format : le premier à 8 manches gagne ; mixte, simples dames/messieurs puis doubles. Équipe de France : F. et A. Lebrun, S. Gauzy, J.N. Yuan, P. Pavade, C. Lutz. Heure de Paris (Chengdu = +7 h).
+✅ Résultat : Victoire 8-7",,,"30.5800,104.0600"
+ittf-mtwc-2026-fra-hong-kong,approved,Tennis de table,🏓,Coupe du monde mixte : France vs Hong Kong,2026-12-03 10:30,2026-12-03 13:00,Europe/Paris,"Chengdu High-tech Zone Sports Center, Chengdu (Chine)",https://www.ittf.com/tournament/3378/ittf-mixed-team-world-cup-chengdu-2026-presented-by-china-telecom/,"Poule 1 (J5) — ITTF Mixed Team World Cup 2026.
+Format : le premier à 8 manches gagne ; mixte, simples dames/messieurs puis doubles. Équipe de France : F. et A. Lebrun, S. Gauzy, J.N. Yuan, P. Pavade, C. Lutz. Heure de Paris (Chengdu = +7 h).
+✅ Résultat : Victoire de la France (score à confirmer)",,,"30.5800,104.0600"
 swim-wc25m-2026-20261203,approved,Sport,🏊,Natation – Mondiaux petit bassin Pékin – Finales J3 · Marchand 200 m papillon,2026-12-03 12:00,2026-12-03 14:30,Europe/Paris,"Water Cube, Pékin",https://sport-pulse.com/mondiaux-petit-bassin-2026-heure-chaine/,"Marchand en finale du 200 m papillon (référence : 1'51""72 aux Euros 2026 en grand bassin, titre). Résultats non vérifiés.
 
 Finales en direct sur France 3, France 4 et france.tv (heure de Paris, ~12h = 19h à Pékin).
@@ -5425,6 +5446,9 @@ swim-wc25m-2026-20261204,approved,Sport,🏊,"Natation – Mondiaux petit bassin
 
 Finales en direct sur France 3, France 4 et france.tv (heure de Paris, ~12h = 19h à Pékin).
 Équipe de France (18) : Aitkaci, Aubry, Cristofini, Fuchs, Grousset, Joly, Marchand, Mattenet, Ndoye-Brouard, Osman, Secchi, Tomac, Yebba ; Gastaldello, Lechevalier, Mahieu, Moluh, Pigrée.",,,"39.9929,116.3906"
+ittf-mtwc-2026-fra-coree,approved,Tennis de table,🏓,Coupe du monde mixte : France 5-8 Corée du Sud,2026-12-04 12:30,2026-12-04 15:00,Europe/Paris,"Chengdu High-tech Zone Sports Center, Chengdu (Chine)",https://www.ittf.com/tournament/3378/ittf-mixed-team-world-cup-chengdu-2026-presented-by-china-telecom/,"Poule 1 (J6) — ITTF Mixed Team World Cup 2026.
+Format : le premier à 8 manches gagne ; mixte, simples dames/messieurs puis doubles. Équipe de France : F. et A. Lebrun, S. Gauzy, J.N. Yuan, P. Pavade, C. Lutz. Heure de Paris (Chengdu = +7 h).
+✅ Résultat : Défaite 5-8 (« quart de finale virtuel » : la Corée prend la place en phase 2 ; score d'après le classement officiel)",,,"30.5800,104.0600"
 biathlon-wc-2627-hoc-sprint-h-20261204@biathlon,approved,Sport,🎿🎯,Biathlon CdM · Sprint 10 km hommes — Hochfilzen,2026-12-04 14:15,2026-12-04 15:30,Europe/Paris,Hochfilzen (Autriche),https://guide-ski.fr/calendrier-biathlon-2026-2027/,"🎿 Coupe du monde de biathlon 2026-27 — Hochfilzen
 Sprint 10 km hommes
 Heure de Paris, fin estimée. Horaires susceptibles d'être modifiés par l'IBU. Diffusion : La Chaîne L'Équipe / Eurosport.
@@ -5448,6 +5472,9 @@ Heure de Paris, fin estimée. Horaires susceptibles d'être modifiés par l'IBU.
 Tags : Domicile, Hockey sur glace, Ligue Magnus",,,"45.1859,5.7360"
 concert-les-tambours-du-bronx-sidilarsen-20261205,approved,Concert,🤘,Les Tambours du Bronx + Sidilarsen,2026-12-05,2026-12-05,Europe/Paris,"La Rayonne, Villeurbanne",https://www.songkick.com/metro-areas/28889-france-lyon/genre/rock,"Industrial metal. Time not published in my source: all-day placeholder, check the ticket.",,,"45.7699,4.8791"
 athle-wit-2027,approved,Athlétisme,🏃,World Athletics Indoor Tour 2027 (saison),2026-12-05,2027-03-14,Europe/Paris,Monde,https://en.wikipedia.org/wiki/2027_World_Athletics_Indoor_Tour,"Du 5 décembre 2026 au 13 mars 2027, 75 meetings. Étapes Gold du 27 janvier au 14 février. Pas de Mondiaux en salle en 2027 (prochains : 3-5 mars 2028, Bhubaneswar).",,,
+ittf-mtwc-2026-fra-taipei,approved,Tennis de table,🏓,Coupe du monde mixte : France vs Taipei chinois,2026-12-05 07:00,2026-12-05 09:30,Europe/Paris,"Chengdu High-tech Zone Sports Center, Chengdu (Chine)",https://www.ittf.com/tournament/3378/ittf-mixed-team-world-cup-chengdu-2026-presented-by-china-telecom/,"Phase de classement 5e-8e place — ITTF Mixed Team World Cup 2026.
+Format : le premier à 8 manches gagne ; mixte, simples dames/messieurs puis doubles. Équipe de France : F. et A. Lebrun, S. Gauzy, J.N. Yuan, P. Pavade, C. Lutz. Heure de Paris (Chengdu = +7 h).
+✅ Résultat : Résultat à confirmer",,,"30.5800,104.0600"
 swim-wc25m-2026-20261205,approved,Sport,🏊,Natation – Mondiaux petit bassin Pékin – Finales J5 · Marchand 400 m 4 nages,2026-12-05 12:00,2026-12-05 14:30,Europe/Paris,"Water Cube, Pékin",https://sport-pulse.com/mondiaux-petit-bassin-2026-heure-chaine/,"Marchand sur 400 m 4 nages. Références : record du monde petit bassin 3'54""33 (Tomoyuki Matsushita, 11 octobre 2026) ; record du monde grand bassin de Marchand 4'02""50 (2023). Avec Grousset, une des meilleures chances de podium français.
 
 Finales en direct sur France 3, France 4 et france.tv (heure de Paris, ~12h = 19h à Pékin).
@@ -5465,6 +5492,9 @@ hockey-che-d1-2026-j13-meudon,approved,Hockey,🏒🐘,J13 · Meudon 🆚 Chamb�
 🆚 Adversaire : Meudon
 📺 Diffusion : HockeyFrance.TV (direct et replay)",,,"48.8143,2.2386"
 concert-papa-roach-20261206,approved,Concert,🤘,Papa Roach,2026-12-06,2026-12-06,Europe/Paris,"LDLC Arena, Décines (Lyon)",https://www.songkick.com/metro-areas/28889-france-lyon/genre/rock,"Time not published in my source: all-day placeholder, check the ticket.",,,"45.7874,4.9544"
+ittf-mtwc-2026-fra-russie,approved,Tennis de table,🏓,Coupe du monde mixte : France vs Russie (5e place),2026-12-06 04:30,2026-12-06 07:00,Europe/Paris,"Chengdu High-tech Zone Sports Center, Chengdu (Chine)",https://www.ittf.com/tournament/3378/ittf-mixed-team-world-cup-chengdu-2026-presented-by-china-telecom/,"Match de classement 5e/6e place — ITTF Mixed Team World Cup 2026.
+Format : le premier à 8 manches gagne ; mixte, simples dames/messieurs puis doubles. Équipe de France : F. et A. Lebrun, S. Gauzy, J.N. Yuan, P. Pavade, C. Lutz. Heure de Paris (Chengdu = +7 h).
+À confirmer : Match pour la 5e place, programme à confirmer (adversaire donné par une source unique)",,,"30.5800,104.0600"
 swim-wc25m-2026-20261206,approved,Sport,🏊,Natation – Mondiaux petit bassin Pékin – Finales J6 · Relais 4x100 m 4 nages (Marchand),2026-12-06 11:00,2026-12-06 13:30,Europe/Paris,"Water Cube, Pékin",https://sport-pulse.com/mondiaux-petit-bassin-2026-heure-chaine/,"Dernière session, démarre à 11h. Marchand au relais 4x100 m 4 nages (les relais français avaient pris l'argent aux Mondiaux 2025 en grand bassin).
 
 Finales en direct sur France 3, France 4 et france.tv (heure de Paris, ~12h = 19h à Pékin).

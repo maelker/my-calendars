@@ -3,7 +3,7 @@
 `events.csv` is the single source of truth. On every push to `main` (and daily at 05:00 UTC),
 GitHub Actions builds one `.ics` per category (see `categories.csv`) plus `all.ics`, and publishes them on GitHub Pages.
 
-Subscribe to: `https://<username>.github.io/<repo>/concerts.ics` (same for sports, esports, other, all).
+Subscribe to: `https://maelker.github.io/my-calendars/concerts.ics` (same for sports, esports, other, all).
 
 ## Add an event
 1. Open a pull request that adds a row to `events.csv` (status `approved`).
@@ -58,7 +58,7 @@ Apple Calendar: for a subscribed calendar, iOS/macOS may ignore alerts. Check *R
 `pip install -r requirements.txt` (once; needed on Windows), then `python scripts/build_ics.py --check --strict`
 
 ## Edit page (`/edit.html`)
-After a build, `https://<username>.github.io/<repo>/edit.html` lets you search, edit, add, duplicate and delete events
+After a build, `https://maelker.github.io/my-calendars/edit.html` lets you search, edit, add, duplicate and delete events
 (title, dates, times, place, link, notes, recurrence, categories) from a phone or computer.
 - **Place:** type an address or venue (OpenStreetMap search, no key needed) or paste a Google Maps / Apple Plans link. The address goes in `location`, the GPS point in `geo`. Short links (`maps.app.goo.gl`) cannot be read: paste the long link.
 - **Saving:** ⚙️ → enter your repo and a *fine-grained* GitHub token limited to this repo (Contents: Read and write; Pull requests: Read and write for pull-request mode). The token stays in your browser only. Without a token you can still edit and download the CSV.

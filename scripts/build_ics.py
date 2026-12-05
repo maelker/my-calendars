@@ -13,8 +13,18 @@ Rules:
     event with uid "<uid>-YYYYMMDD". To change a single occurrence, add its date to `exceptions` of the
     series and add a normal row with uid "<uid>-YYYYMMDD".
   * Optional `geo` column ("lat,lon"): adds GEO + X-APPLE-STRUCTURED-LOCATION so Apple Calendar shows a map pin.
+  * Reminders (VALARM): optional columns `alarms` (timed events) and `alarms_allday` in categories.csv,
+    ISO-8601 offsets separated by ';' (e.g. "-PT30M" = 30 min before, "-P1D;-PT2H").
+  * events.csv has a fixed order (see README, "Fixed sort order"): `--sort` rewrites the file in that order,
+    `--check --strict` fails if it is not sorted or if two approved rows are the same event.
+  * `--audit [--report DIR]` lists rows to confirm and past matches without a result (CSV files in DIR).
+
+More usage:
+  python scripts/build_ics.py --check --strict     # + sort order and duplicate events (used by CI)
+  python scripts/build_ics.py --sort               # rewrite events.csv in the fixed order
+  python scripts/build_ics.py --audit --report reports
 """
-import argparse, csv, sys, hashlib, json, re
+import argparse, csv, os, sys, hashlib, json, re
 from datetime import datetime, timedelta, timezone, date, time
 from pathlib import Path
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
@@ -41,6 +51,24 @@ def load_categories(path):
                 out.append((r["category"].strip(), (r.get("slug") or r["category"]).strip().lower(),
                             (r.get("calendar_name") or r["category"]).strip()))
     return out or DEFAULT_CATEGORIES
+
+
+ALARM_RE = re.compile(r"^-?P(?:\d+D)?(?:T(?:\d+H)?(?:\d+M)?)?$")
+
+
+def load_alarms(path):
+    """categories.csv columns `alarms` / `alarms_allday` -> {category: (timed, allday)} (lists of ISO offsets)."""
+    out = {}
+    if not Path(path).exists():
+        return out
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            cat = (r.get("category") or "").strip()
+            if not cat:
+                continue
+            split = lambda v: [x.strip() for x in (v or "").split(";") if x.strip()]
+            out[cat] = (split(r.get("alarms")), split(r.get("alarms_allday")))
+    return out
 
 
 def check_tz_database():
@@ -105,7 +133,8 @@ def occurrences(rule, start_local, all_day, tzname, exceptions):
     return out
 
 
-def load_events(path, categories):
+def load_events(path, categories, alarms=None):
+    alarms = alarms or {}
     cats = {c: s for c, s, _ in categories}
     errors, events, seen = [], [], set()
     with open(path, newline="", encoding="utf-8-sig") as f:
@@ -154,6 +183,10 @@ def load_events(path, categories):
             except Exception as e:
                 errors.append(f"line {n} ({uid}): bad start/end ({e}). Use YYYY-MM-DD HH:MM or YYYY-MM-DD")
                 continue
+            for spec in alarms.get(cat, ([], []))[0] + alarms.get(cat, ([], []))[1]:
+                if not ALARM_RE.match(spec) or spec in ("P", "-P", "PT", "-PT"):
+                    errors.append(f"line {n} ({uid}): bad alarm '{spec}' in categories.csv (e.g. -PT30M, -P1D)")
+                    break
             geo = (row.get("geo") or "").strip()
             if geo:
                 try:
@@ -192,7 +225,8 @@ def load_events(path, categories):
                     start=start, end=end, all_day=all_day,
                     location=(row.get("location") or "").strip(), geo=geo,
                     url=(row.get("url") or "").strip(),
-                    notes=(row.get("notes") or "").strip(), series=bool(rule), base_uid=uid))
+                    notes=(row.get("notes") or "").strip(), series=bool(rule), base_uid=uid,
+                    alarms=list(alarms.get(cat, ([], []))[1 if all_day else 0])))
     return events, errors
 
 
@@ -245,6 +279,8 @@ def vevent(e, stamp):
         lines.append(f"DESCRIPTION:{esc(desc)}")
     if e["url"]:
         lines.append(f"URL:{e['url']}")
+    for trig in e.get("alarms", []):
+        lines += ["BEGIN:VALARM", "ACTION:DISPLAY", f"DESCRIPTION:{esc(summary)}", f"TRIGGER:{trig}", "END:VALARM"]
     lines.append("END:VEVENT")
     return lines
 
@@ -262,6 +298,104 @@ def calendar(name, events):
         lines += vevent(e, stamp)
     lines.append("END:VCALENDAR")
     return "\r\n".join(fold(l) for l in lines) + "\r\n"
+
+
+
+# ---------------------------------------------------------------- fixed sort order + audit
+MATCH_CATS = {"Football", "Rugby", "Hockey", "Tennis de table", "Sport"}
+CONFIRM_RE = re.compile(r"à confirmer|à préciser|provisoire|non publi", re.I)
+SCORE_RE = re.compile(r"\d+\s*-\s*\d+")
+RESULT_MARK = "✅ Résultat"
+
+
+def _sort_key(row, order):
+    start = (row.get("start") or "").strip()
+    if len(start) == 10:
+        start += " 00:00"
+    return (start, order.get((row.get("category") or "").strip(), 999), (row.get("uid") or "").strip())
+
+
+def read_rows(path):
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        r = csv.DictReader(f)
+        return list(r), r.fieldnames
+
+
+def check_sorted(path, categories):
+    """Fixed order: local start (date-only = 00:00), then category order of categories.csv, then uid."""
+    rows, _ = read_rows(path)
+    order = {c: i for i, (c, _, _) in enumerate(categories)}
+    keys = [_sort_key(r, order) for r in rows]
+    return [f"{rows[i]['uid']} ({keys[i][0]}) comes after {rows[i-1]['uid']} ({keys[i-1][0]})"
+            for i in range(1, len(keys)) if keys[i] < keys[i - 1]]
+
+
+def sort_file(path, categories):
+    rows, fields = read_rows(path)
+    order = {c: i for i, (c, _, _) in enumerate(categories)}
+    rows.sort(key=lambda r: _sort_key(r, order))
+    with open(path, "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.DictWriter(f, fieldnames=fields, lineterminator="\r\n")
+        w.writeheader()
+        w.writerows(rows)
+    return len(rows)
+
+
+def find_duplicates(path):
+    """Two approved rows with the same category, title and start are the same event under two uids."""
+    rows, _ = read_rows(path)
+    seen, out = {}, []
+    for r in rows:
+        if (r.get("status") or "").strip().lower() != "approved":
+            continue
+        k = ((r.get("category") or "").strip(), (r.get("title") or "").strip().lower(), (r.get("start") or "").strip())
+        if k in seen:
+            out.append(f"{r['uid']} duplicates {seen[k]} ({k[1]!r}, {k[2]})")
+        else:
+            seen[k] = r["uid"]
+    return out
+
+
+def audit(path, since_days=60, today=None):
+    """-> (to_confirm, missing_result): lists of dicts. A past match is 'missing a result' when its category is a
+    match category, the title has no score and the notes have no '✅ Résultat' line."""
+    today = today or date.today()
+    rows, _ = read_rows(path)
+    to_confirm, missing = [], []
+    for r in rows:
+        if (r.get("status") or "").strip().lower() != "approved":
+            continue
+        start, end = (r.get("start") or "").strip()[:10], ((r.get("end") or r.get("start") or "").strip()[:10])
+        text = " ".join(r.get(k) or "" for k in ("title", "notes", "location"))
+        base = dict(uid=r["uid"], category=r["category"], start=r["start"], title=r["title"], url=r.get("url", ""))
+        if end >= today.isoformat() and CONFIRM_RE.search(text):
+            to_confirm.append(dict(base, motif="à confirmer / provisoire"))
+        if end < today.isoformat() and r["category"] in MATCH_CATS and RESULT_MARK not in (r.get("notes") or "") \
+                and not SCORE_RE.search(r["title"]):
+            recent = start >= (today - timedelta(days=since_days)).isoformat()
+            missing.append(dict(base, recent="oui" if recent else "non", motif="résultat manquant"))
+    return to_confirm, missing
+
+
+def write_report(directory, to_confirm, missing):
+    d = Path(directory)
+    d.mkdir(parents=True, exist_ok=True)
+    for name, data, cols in (("a_confirmer.csv", to_confirm, ["uid", "category", "start", "title", "motif", "url"]),
+                             ("sans_resultat.csv", missing, ["uid", "category", "start", "title", "recent", "motif", "url"])):
+        with open(d / name, "w", newline="", encoding="utf-8-sig") as f:
+            w = csv.DictWriter(f, fieldnames=cols, lineterminator="\r\n", extrasaction="ignore")
+            w.writeheader()
+            w.writerows(data)
+
+
+def annotate(kind, items, limit=40):
+    """Print GitHub Actions warning annotations (plain lines elsewhere)."""
+    gh = os.environ.get("GITHUB_ACTIONS") == "true"
+    for it in items[:limit]:
+        msg = f"{kind}: {it['uid']} ({it['start'][:10]}) {it['title']}"
+        print(f"::warning file=events.csv,title={kind}::{msg}" if gh else f"WARNING {msg}")
+    if len(items) > limit:
+        print(f"... and {len(items) - limit} more {kind}")
 
 
 INDEX = """<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -283,10 +417,31 @@ def main():
     ap.add_argument("--categories", default=str(ROOT / "categories.csv"))
     ap.add_argument("--out", default=None)
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--strict", action="store_true", help="also fail on unsorted file and duplicate events")
+    ap.add_argument("--sort", action="store_true", help="rewrite the CSV in the fixed sort order")
+    ap.add_argument("--audit", action="store_true", help="list rows to confirm and past matches without a result")
+    ap.add_argument("--report", default=None, help="directory for the audit CSV files")
+    ap.add_argument("--since", type=int, default=60, help="audit: warn only for matches of the last N days")
     a = ap.parse_args()
     check_tz_database()
     categories = load_categories(a.categories)
-    events, errors = load_events(a.csv, categories)
+    if a.sort:
+        print(f"Sorted {sort_file(a.csv, categories)} rows in {a.csv}")
+        return
+    if a.audit:
+        tc, miss = audit(a.csv, a.since)
+        recent = [m for m in miss if m["recent"] == "oui"]
+        print(f"{len(tc)} rows to confirm, {len(miss)} past matches without result ({len(recent)} in the last {a.since} days)")
+        annotate("to-confirm", tc)
+        annotate("missing-result", recent)
+        if a.report:
+            write_report(a.report, tc, miss)
+            print("Reports written in", a.report)
+        return
+    events, errors = load_events(a.csv, categories, load_alarms(a.categories))
+    if a.strict:
+        errors += [f"not sorted: {m}" for m in check_sorted(a.csv, categories)[:5]]
+        errors += [f"duplicate event: {m}" for m in find_duplicates(a.csv)]
     if errors:
         print("Validation errors:")
         for e in errors:

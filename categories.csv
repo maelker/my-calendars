@@ -14,7 +14,8 @@ Moto,moto,🏍️ Moto,-PT1H,-PT15H
 Tennis de table,table-tennis,🏓 Tennis de table,-PT1H;-PT15M,-PT15H
 Olympiques,olympics,🥇 Jeux Olympiques,-P1D;-PT1H,-PT15H
 Sport,sports,🏅 Sport (autres),-PT1H,-PT15H
-Esport,esports,🎮 Esports · Twitch,-PT15M,-PT15H
+Esport,esports,🎮 Esport,-PT15M,-PT15H
+Créateurs,creators,🎬 Créateurs,-PT1H,-PT15H
 Podcast,podcasts,🎙️ Podcasts,-PT15M,-PT15H
 Stream,streams,📺 Stream · Tournages,-PT1H,-PT15H
 Other,other,📌 Perso · Autres,-PT1H,-PT15H

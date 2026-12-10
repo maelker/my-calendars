@@ -1,4 +1,4 @@
-﻿category,slug,calendar_name,alarms,alarms_allday
+category,slug,calendar_name,alarms,alarms_allday
 Concert,concerts,🎸 Concerts,-P1D;-PT2H,-PT15H
 Festival,festivals,🎪 Festivals,-P1D,-PT15H
 Football,football,⚽ Football,-PT30M,
@@ -11,5 +11,6 @@ Tennis de table,table-tennis,🏓 Tennis de table,,
 Olympiques,olympics,🥇 Jeux Olympiques,,
 Sport,sports,🏅 Sport (autres),,
 Esport,esports,🎮 Esports · Twitch,,
-Stream,streams,📺 Podcasts,,
+Podcast,podcasts,🎙️ Podcasts,,
+Stream,streams,📺 Stream · Tournages,,
 Other,other,📌 Perso · Autres,,

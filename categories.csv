@@ -1,16 +1,20 @@
 category,slug,calendar_name,alarms,alarms_allday
 Concert,concerts,🎸 Concerts,-P1D;-PT2H,-PT15H
-Festival,festivals,🎪 Festivals,-P1D,-PT15H
-Football,football,⚽ Football,-PT30M,
-Rugby,rugby,🏉 Rugby,-PT30M,
-Hockey,hockey,🏒 Hockey,-PT30M,
-Athlétisme,athletics,🏃 Athlé · Natation,,
-Cyclisme,cycling,🚴 Cyclisme · VTT · BMX,,
-Mécanique,motorsport,🏍️ Moto · Auto,,
-Tennis de table,table-tennis,🏓 Tennis de table,,
-Olympiques,olympics,🥇 Jeux Olympiques,,
-Sport,sports,🏅 Sport (autres),,
-Esport,esports,🎮 Esports · Twitch,,
-Podcast,podcasts,🎙️ Podcasts,,
-Stream,streams,📺 Stream · Tournages,,
-Other,other,📌 Perso · Autres,,
+Festival,festivals,🎪 Festivals,-P1D;-PT2H,-PT15H
+Football,football,⚽ Football,-PT1H;-PT15M,-PT15H
+Rugby,rugby,🏉 Rugby,-PT1H;-PT15M,-PT15H
+Hockey,hockey,🏒 Hockey,-PT1H;-PT15M,-PT15H
+Handball,handball,🤾 Handball,-PT1H;-PT15M,-PT15H
+Biathlon,biathlon,🎿 Biathlon,-PT1H,-PT15H
+Athlétisme,athletics,🏃 Athlétisme,-PT1H,-PT15H
+Natation,swimming,🏊 Natation,-PT1H,-PT15H
+Cyclisme,cycling,🚴 Cyclisme · VTT · BMX,-PT1H,-PT15H
+Auto,auto,🏎️ Auto,-PT1H,-PT15H
+Moto,moto,🏍️ Moto,-PT1H,-PT15H
+Tennis de table,table-tennis,🏓 Tennis de table,-PT1H;-PT15M,-PT15H
+Olympiques,olympics,🥇 Jeux Olympiques,-P1D;-PT1H,-PT15H
+Sport,sports,🏅 Sport (autres),-PT1H,-PT15H
+Esport,esports,🎮 Esports · Twitch,-PT15M,-PT15H
+Podcast,podcasts,🎙️ Podcasts,-PT15M,-PT15H
+Stream,streams,📺 Stream · Tournages,-PT1H,-PT15H
+Other,other,📌 Perso · Autres,-PT1H,-PT15H

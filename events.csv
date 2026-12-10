@@ -4,7 +4,7 @@ D773AD46-06B1-4AB7-A184-91EC7C48044B,approved,Sport,🏅,50th Super Bowl,2016-02
 81B4751E-CCE9-45DD-AB87-13CF6D03E253,approved,Hockey,🏒,Hockey,2016-02-20 20:00,2016-02-20 22:30,Europe/Paris,Patinoire pôle sud,,"� de finales
 Bruleurs de loups / Rouen",,,
 1F998CE3-F08E-437D-91FD-34AA7D729FFE,approved,Sport,🏅,Handball féminin finale France-Norvège,2017-12-17 17:30,2017-12-17 18:30,Europe/Paris,,,,,,
-CFFD2149-0E2D-44F3-8F4D-A1B04997CBCE,approved,Cyclisme,🚴,Échappé belle papa,2018-08-31 18:00,2018-09-02 19:00,Europe/Paris,,,,,,
+CFFD2149-0E2D-44F3-8F4D-A1B04997CBCE,approved,Athlétisme,🚴,Échappé belle papa,2018-08-31 18:00,2018-09-02 19:00,Europe/Paris,,,,,,
 51B192F1-C074-492B-85BE-C680308437C3,approved,Sport,🏅,NBA game Miami Heat - Charlotte Hornets,2018-10-20 20:00,2018-10-20 23:00,America/New_York,,,,,,
 FF249556-607E-45E6-9784-44661F40C9EF,approved,Sport,🏅,Final hand,2019-01-27 17:30,2019-01-27 19:30,America/New_York,,,,,,
 D5FEBDD7-6BE1-4128-8581-43D374415E68,approved,Sport,🏅,SuperBowl LIII,2019-02-03 18:30,2019-02-03 22:30,America/New_York,,,,,,
@@ -46,7 +46,7 @@ Circuit du Circuit, 30210 Lédenon, France",,"Adresse : Circuit du Circuit, 3021
 49132BFC-9089-4CBA-BA5A-FB6E034D6249,approved,Esport,🎮,ZRT Trackmania Cup,2021-07-29 19:00,2021-07-29 23:59,Europe/Paris,,,,,,
 0F59F473-D92D-4057-AAD7-CCA0EF1F1829,approved,Esport,🕹️,Popcorn,2021-09-07 20:00,2021-09-07 22:00,Europe/Paris,,,,FREQ=WEEKLY;UNTIL=20220628T180000Z,,
 B8B5D9F6-37F3-46A0-8CD6-54F28A791557,approved,Esport,🎮,ZEvent 2021,2021-10-29 18:00,2021-11-01 02:00,Europe/Paris,,,,,,
-53D73905-1102-4F26-8545-E13920DF1270,approved,Concert,🎤,FCKG HALLOWEEN,2021-10-31 19:30,2021-11-01 05:00,Europe/Paris,Zénith Sud,https://facebook.com/events/s/fckg-halloween/716320359149989/,"Préparez-vous pour une toute nouvelle aventure... Le 31 Octobre 2021, les démons prennent possession du Zénith de Montpellier ! 😈💥🇨🇵
+53D73905-1102-4F26-8545-E13920DF1270,approved,Festival,🎤,FCKG HALLOWEEN,2021-10-31 19:30,2021-11-01 05:00,Europe/Paris,Zénith Sud,https://facebook.com/events/s/fckg-halloween/716320359149989/,"Préparez-vous pour une toute nouvelle aventure... Le 31 Octobre 2021, les démons prennent possession du Zénith de Montpellier ! 😈💥🇨🇵
 
 👹 Tickets : www.fckg-halloween.com/tickets
 _____________________________
@@ -268,7 +268,7 @@ D23F8F0B-4A87-475A-903A-45D1E62A88A2,approved,Mécanique,🏍️,MXGP Flanders (
 Lommel-Balendijk, 3920 Lommel, Belgium",,"Adresse : Lommel-Balendijk, 3920 Lommel, Belgium · Lieu : Stedelijk Motorcrosscentrum Lommel · GPS : 51.213880,5.282993",,,"51.213880,5.282993"
 3487CC4D-486F-425B-A949-FD3E0BA39B63-20220728,approved,Stream,🎙️,After Ride Show #S01E15 - Robin Sené,2022-07-28 20:00,2022-07-28 22:00,Europe/Paris,,,,,,
 3487CC4D-486F-425B-A949-FD3E0BA39B63-20220804,approved,Stream,🎙️,After Ride Chill #2,2022-08-04 20:00,2022-08-04 22:00,Europe/Paris,,,,,,
-DC0828DB-A575-48EB-A738-FB2BE0C83928,approved,Concert,🎤,Concert sylak OpenAir,2022-08-07 10:30,2022-08-07 23:55,Europe/Paris,"Saint-Maurice-de-Gourdans
+DC0828DB-A575-48EB-A738-FB2BE0C83928,approved,Festival,🎤,Concert sylak OpenAir,2022-08-07 10:30,2022-08-07 23:55,Europe/Paris,"Saint-Maurice-de-Gourdans
 France",,"Adresse : France · Lieu : Saint-Maurice-de-Gourdans · GPS : 45.820780,5.193930",,,"45.820780,5.193930"
 FCDB9903-1495-4735-B03A-9CC77B36F1E7,approved,Mécanique,🏍️,MXGP Swedes,2022-08-07 16:00,2022-08-07 17:00,Europe/Paris,Uddevalla,,"GPS : 58.353591,11.895022",,,"58.353591,11.895022"
 6445703A-1360-4F3A-A4B5-B0C4ED005004,approved,Mécanique,🏍️,MotoGP,2022-08-07 16:30,2022-08-07 17:30,Europe/Paris,"Silverstone Circuit
@@ -304,7 +304,7 @@ F234A00C-24F7-449E-AB5C-8C8BFF4CF063,approved,Esport,🕹️,Grand Prix Explorer
 030558D9-4E16-4BE2-9E3D-1030A2A3C278-20221012,approved,Stream,🎙️,After Ride Show #S02E06 (21) - Julien Dupont,2022-10-12 20:00,2022-10-12 22:00,Europe/Paris,,,,,,
 56275A84-1085-44FB-B6BE-566FB2B7A44E,approved,Mécanique,🏍️,MotoGP,2022-10-16 07:00,2022-10-16 08:00,Europe/Paris,"Phillip Island Circuit
 381 Back Beach Rd, Ventnor VIC 3922, Australia",,"Adresse : 381 Back Beach Rd, Ventnor VIC 3922, Australia · Lieu : Phillip Island Circuit · GPS : -38.501598,145.232005",,,"-38.501598,145.232005"
-5A9833AD-4F6C-4747-9FDF-AB39F0404811,approved,Concert,🎤,Hellfeeeeest 🤟🤟🤟🤟🔥🔥🔥🔥,2022-10-18 13:00,2022-10-18 14:00,Europe/Paris,,,,,,
+5A9833AD-4F6C-4747-9FDF-AB39F0404811,approved,Festival,🎤,Hellfeeeeest 🤟🤟🤟🤟🔥🔥🔥🔥,2022-10-18 13:00,2022-10-18 14:00,Europe/Paris,,,,,,
 7E76FDBB-EEFB-48E5-B43A-CF0C405ABC33,approved,Concert,🎤,THE GROOVE SESSIONS LIVE + AL TARBA • Concert hip-hop,2022-10-22 20:00,2022-10-22 23:55,Europe/Paris,"L'heure bleue, Avenue Jean Vilar, Saint-Martin-d'Hères, France",,"Merci d'imprimer ce billet ou de le présenter sur votre smartphone à l'entrée de l'événement. Une pièce d'identité pourra vous être demandée.
 
 --
@@ -313,13 +313,13 @@ http://go.addtocalendar.com",,,
 030558D9-4E16-4BE2-9E3D-1030A2A3C278-20221026,approved,Stream,🎙️,After Ride Show #S02E07 (22) - Evo BikePark,2022-10-26 20:00,2022-10-26 22:00,Europe/Paris,,,,,,
 030558D9-4E16-4BE2-9E3D-1030A2A3C278-20221102,approved,Stream,🎙️,After Ride Show #S02E08 (23) - Kevin Meyer,2022-11-02 20:00,2022-11-02 22:00,Europe/Paris,,,,,,
 66663689-3102-432B-BC29-CD49E6555FC3,approved,Esport,🕹️,Worlds de LOL,2022-11-05 22:00,2022-11-05 23:00,Europe/Paris,,,,,,
-D1B62341-F09E-4429-BE2B-A259E5640107,approved,Concert,🎤,OBF,2022-11-05 23:55,2022-11-06 05:55,Europe/Paris,"La Belle Electrique
+D1B62341-F09E-4429-BE2B-A259E5640107,approved,Festival,🎤,OBF,2022-11-05 23:55,2022-11-06 05:55,Europe/Paris,"La Belle Electrique
 12 Esplanade Andry Farcy, 38000 Grenoble, France",,"Adresse : 12 Esplanade Andry Farcy, 38000 Grenoble, France · Lieu : La Belle Electrique · GPS : 45.187089,5.704399",,,"45.187089,5.704399"
 C68ED41D-1926-4F07-99F7-19EE1D5878A0,approved,Mécanique,🏍️,MotoGP,2022-11-06 14:00,2022-11-06 15:00,Europe/Paris,"Circuit de la Comunitat Valenciana Ricardo Tormo
 A-3 Salida 334, 46380 Cheste, Valencia, Spain",,"Adresse : A-3 Salida 334, 46380 Cheste, Valencia, Spain · Lieu : Circuit de la Comunitat Valenciana Ricardo Tormo · GPS : 39.486091,-0.629954",,,"39.486091,-0.629954"
 030558D9-4E16-4BE2-9E3D-1030A2A3C278-20221109,approved,Stream,🎙️,After Ride Show #S02E09 (24) - Thibault Dupont,2022-11-09 20:00,2022-11-09 22:00,Europe/Paris,,,,,,
 030558D9-4E16-4BE2-9E3D-1030A2A3C278-20221116,approved,Stream,🎙️,After Ride Show #S02E10 (25) - Sone-Per,2022-11-16 20:00,2022-11-16 22:00,Europe/Paris,,,,,,
-46EE0084-D2C0-4074-811F-7B9044AEE08A,approved,Sport,🏅,Eleven - AllStars,2022-11-19 19:00,2022-11-19 22:00,Europe/Paris,,,,,,
+46EE0084-D2C0-4074-811F-7B9044AEE08A,approved,Esport,🏅,Eleven - AllStars,2022-11-19 19:00,2022-11-19 22:00,Europe/Paris,,,,,,
 030558D9-4E16-4BE2-9E3D-1030A2A3C278-20221123,approved,Stream,🎙️,After Ride Show #S02E11 (26) - Nico Vink,2022-11-23 20:00,2022-11-23 22:00,Europe/Paris,,,,,,
 0A47F04C-068C-48D0-81A5-E4734940C96A,approved,Concert,🎤,In flames,2022-11-28 20:00,2022-11-28 21:00,Europe/Paris,"Le Transbordeur
 3 Boulevard de la Bataille de Stalingrad, 69100 Villeurbanne, France",,"Adresse : 3 Boulevard de la Bataille de Stalingrad, 69100 Villeurbanne, France · Lieu : Le Transbordeur · GPS : 45.783941,4.860742",,,"45.783941,4.860742"
@@ -580,7 +580,7 @@ AD4B1C83-E980-4CFD-A4AD-94CF9BB6BF17,approved,Football,⚽,Espagne / France matc
 C3814BB9-6005-44E6-A005-05D22DAE7C2C,approved,Esport,🎮,Qualifier MDI WOW Mandatory,2024-11-08 17:00,2024-11-10 23:00,Europe/Paris,,,,,,
 08B7CCD8-7B06-4B50-8E99-96833391FF02,approved,Esport,🎮,KCX 4 ever rivals - KCORP / KOI,2024-11-09 17:00,2024-11-09 23:30,Europe/Paris,,,,,,
 E0F22DA6-ACA9-44F1-B952-62ED6285C694,approved,Sport,🏅,Vendée Globe,2024-11-10,2024-11-10,Europe/Paris,,,,,,
-A71801B4-B2BE-43D8-8D6D-EE77C64C49F7,approved,Sport,🏅,Match de Félix,2024-11-20 20:45,2024-11-20 21:45,Europe/Paris,,,,,,
+A71801B4-B2BE-43D8-8D6D-EE77C64C49F7,approved,Tennis de table,🏅,Match de Félix,2024-11-20 20:45,2024-11-20 21:45,Europe/Paris,,,,,,
 80DA8BBC-E5C9-4B11-80B9-5C8152C8E7C9,approved,Concert,🎤,Concert de lolo,2024-12-10 19:00,2024-12-10 20:00,Europe/Paris,,,,,,
 FD55EEC6-BF7C-4898-8B90-CC1D28073012,approved,Concert,🎤,Concert avec lolo,2024-12-13 20:00,2024-12-13 21:00,Europe/Paris,"Bertet Musique, 1 Av. Esclangon, 38610 Gières, France",,"GPS : 45.181599,5.786260",,,"45.181599,5.786260"
 376E11D3-6A7D-4429-A953-520E3243AA27,approved,Esport,🕹️,RedBull league of its own,2024-12-15 16:30,2024-12-15 20:30,Europe/Paris,,,,,,
@@ -1752,19 +1752,19 @@ mdp26-16@mael,approved,Athlétisme,🏃,3000m steeple (H),2026-06-28 19:13,2026-
 mdp26-17@mael,approved,Athlétisme,🏃,1500m (F),2026-06-28 19:27,2026-06-28 19:41,Europe/Paris,Stade Charléty,,Course de demi-fond.,,,
 mdp26-18@mael,approved,Athlétisme,🏃,5000m (H),2026-06-28 19:41,2026-06-28 19:55,Europe/Paris,Stade Charléty,,"Durée estimée (~13-14 min pour une course de 5000m à haut niveau).
 Français: Jimmy Gressier.",,,
-gb2026-1@gresiblues,approved,Concert,🎤,Emerald Moon - Grésiblues,2026-06-28 20:00,2026-06-28 21:30,Europe/Paris,Le Touvet,,"1er concert - Classic rock 70s (Thin Lizzy, Led Zeppelin)",,,
+gb2026-1@gresiblues,approved,Festival,🎤,Emerald Moon - Grésiblues,2026-06-28 20:00,2026-06-28 21:30,Europe/Paris,Le Touvet,,"1er concert - Classic rock 70s (Thin Lizzy, Led Zeppelin)",,,
 cdm2026-16e-01@claude,approved,Football,⚽️ 🇿🇦,Afrique du Sud 0-1 🇨🇦 Canada [16e],2026-06-28 21:00,2026-06-28 23:00,Europe/Paris,Los Angeles,,"Seizième de finale Coupe du monde 2026
 
 ✅ Résultat : Afrique du Sud 0-1 Canada",,,
-gb2026-2@gresiblues,approved,Concert,🎤,Connolly Hayes - Grésiblues,2026-06-28 22:00,2026-06-28 23:30,Europe/Paris,Le Touvet,,2ème concert - Blues/rock/soul (UK),,,
+gb2026-2@gresiblues,approved,Festival,🎤,Connolly Hayes - Grésiblues,2026-06-28 22:00,2026-06-28 23:30,Europe/Paris,Le Touvet,,2ème concert - Blues/rock/soul (UK),,,
 83192CB9-0F95-47EB-98A1-3DB02215E80C,approved,Esport,🎮,MSI 2026 Play-In - Karmine vs T1,2026-06-29 05:00,2026-06-29 07:00,Europe/Paris,Daejeon Convention Center II,,Matchs déterminés par les résultats du Jour 1 (winners/losers bracket).,,,
 58A32C4E-C8D9-4FEC-8C12-23E27F42C2E0,approved,Esport,🎮,Mandatory - BJK - VCL EMEA Stage 3,2026-06-29 17:00,2026-06-29 19:00,Europe/Paris,Online,,"Adversaire encore TBD selon le resultat du match du 23 juin contre AlQadsiah Esports.
 VALORANT Challengers 2026 EMEA Stage 3 - Phase de groupes, Groupe A.",,,
 cdm2026-16e-02@claude,approved,Football,⚽️ 🇧🇷,Brésil 2-1 🇯🇵 Japon [16e],2026-06-29 19:00,2026-06-29 21:00,Europe/Paris,Houston,,"Seizième de finale Coupe du monde 2026
 
 ✅ Résultat : Brésil 2-1 Japon",,,
-gb2026-3@gresiblues,approved,Concert,🎤,Little Big Kat - Grésiblues,2026-06-29 20:30,2026-06-29 22:00,Europe/Paris,Barraux,,"1er concert - Jazz blues, swamp blues",,,
-gb2026-4@gresiblues,approved,Concert,🎤,Federico Verteramo - Grésiblues,2026-06-29 22:00,2026-06-29 23:30,Europe/Paris,Barraux,,2ème concert - Blues (Argentine),,,
+gb2026-3@gresiblues,approved,Festival,🎤,Little Big Kat - Grésiblues,2026-06-29 20:30,2026-06-29 22:00,Europe/Paris,Barraux,,"1er concert - Jazz blues, swamp blues",,,
+gb2026-4@gresiblues,approved,Festival,🎤,Federico Verteramo - Grésiblues,2026-06-29 22:00,2026-06-29 23:30,Europe/Paris,Barraux,,2ème concert - Blues (Argentine),,,
 cdm2026-16e-03@claude,approved,Football,⚽️ 🇩🇪,Allemagne 1-1 (t.a.b. 3-4) 🇵🇾 Paraguay [16e],2026-06-29 22:30,2026-06-30 00:30,Europe/Paris,Boston,,"Seizième de finale Coupe du monde 2026
 
 ✅ Résultat : Allemagne 1-1 (t.a.b. 3-4) Paraguay",,,
@@ -1775,8 +1775,8 @@ msi2026-playin-d2@claude,approved,Esport,🎮,MSI 2026 Play-In - Karmine vs Team
 cdm2026-16e-05@claude,approved,Football,⚽️ 🇨🇮,Côte d'Ivoire 1-2 🇳🇴 Norvège [16e],2026-06-30 19:00,2026-06-30 21:00,Europe/Paris,Dallas,,"Seizième de finale Coupe du monde 2026
 
 ✅ Résultat : Côte dIvoire 1-2 Norvège",,,
-gb2026-5@gresiblues,approved,Concert,🎤,The Midnight Blues - Grésiblues,2026-06-30 20:30,2026-06-30 22:00,Europe/Paris,Le Cheylas,,1er concert - Blues électrique,,,
-gb2026-6@gresiblues,approved,Concert,🎤,Jeanette Berger - Grésiblues,2026-06-30 22:00,2026-06-30 23:30,Europe/Paris,Le Cheylas,,"2ème concert - Soul, jazz, gospel",,,
+gb2026-5@gresiblues,approved,Festival,🎤,The Midnight Blues - Grésiblues,2026-06-30 20:30,2026-06-30 22:00,Europe/Paris,Le Cheylas,,1er concert - Blues électrique,,,
+gb2026-6@gresiblues,approved,Festival,🎤,Jeanette Berger - Grésiblues,2026-06-30 22:00,2026-06-30 23:30,Europe/Paris,Le Cheylas,,"2ème concert - Soul, jazz, gospel",,,
 cdm2026-16e-06@claude,approved,Football,⚽️ 🇫🇷,France 3-0 🇸🇪 Suède [16e],2026-06-30 23:00,2026-07-01 01:00,Europe/Paris,East Rutherford,,"Seizième de finale Coupe du monde 2026 - MetLife Stadium
 
 ✅ Résultat : France 3-0 Suède",,,
@@ -1786,8 +1786,8 @@ cdm2026-16e-07@claude,approved,Football,⚽️ 🇲🇽,Mexique 2-0 🇪🇨 Éq
 cdm2026-16e-08@claude,approved,Football,⚽️ 🏴,󠁧󠁢󠁥󠁮󠁧󠁿 Angleterre 2-1 🇨🇩 RD Congo [16e],2026-07-01 18:00,2026-07-01 20:00,Europe/Paris,Atlanta,,"Seizième de finale Coupe du monde 2026
 
 ✅ Résultat : Angleterre 2-1 RD Congo",,,
-gb2026-7@gresiblues,approved,Concert,🎤,Miss Soury - Grésiblues,2026-07-01 20:30,2026-07-01 21:30,Europe/Paris,Bernin,,"1er concert - Blues traditionnel, folk rock",,,
-gb2026-8@gresiblues,approved,Concert,🎤,Franck L. Goldwasser - Grésiblues,2026-07-01 22:00,2026-07-01 23:30,Europe/Paris,Bernin,,2ème concert - Blues traditionnel et moderne,,,
+gb2026-7@gresiblues,approved,Festival,🎤,Miss Soury - Grésiblues,2026-07-01 20:30,2026-07-01 21:30,Europe/Paris,Bernin,,"1er concert - Blues traditionnel, folk rock",,,
+gb2026-8@gresiblues,approved,Festival,🎤,Franck L. Goldwasser - Grésiblues,2026-07-01 22:00,2026-07-01 23:30,Europe/Paris,Bernin,,2ème concert - Blues traditionnel et moderne,,,
 cdm2026-16e-09@claude,approved,Football,⚽️ 🇧🇪,Belgique 3-2 🇸🇳 Sénégal [16e],2026-07-01 22:00,2026-07-02 00:00,Europe/Paris,États-Unis,,"Seizième de finale Coupe du monde 2026
 
 ✅ Résultat : Belgique 3-2 Sénégal",,,
@@ -1799,11 +1799,11 @@ Karmine Corp 0 : 2 Team Vitality
 Résultat : Défaite – KC tombe en lower bracket.",,,
 euroc-jeudi-2026@all,approved,Festival,🎤,Eurockéennes - Jeudi 2 juillet (rock/punk) - The Offspring,2026-07-02 17:00,2026-07-03 02:00,Europe/Paris,Presqu'île du Malsaucy,,"Ouverture 17h. Upchuck (17h45), Social Distortion (19h15), The Offspring (21h), Airbourne (23h15).
 🎤 Têtes d'affiche : The Offspring, Social Distortion, Airbourne.",,,
-gb2026-9@gresiblues,approved,Concert,🎤,Pacôme Rotondo - Grésiblues,2026-07-02 20:30,2026-07-02 22:00,Europe/Paris,Montbonnot St Martin,,1er concert - Blues rock,,,
+gb2026-9@gresiblues,approved,Festival,🎤,Pacôme Rotondo - Grésiblues,2026-07-02 20:30,2026-07-02 22:00,Europe/Paris,Montbonnot St Martin,,1er concert - Blues rock,,,
 cdm2026-16e-11@claude,approved,Football,⚽️ 🇪🇸,Espagne 3-0 🇦🇹 Autriche [16e],2026-07-02 21:00,2026-07-02 23:00,Europe/Paris,États-Unis,,"Seizième de finale Coupe du monde 2026
 
 ✅ Résultat : Espagne 3-0 Autriche",,,
-gb2026-10@gresiblues,approved,Concert,🎤,Kathy Boyé & The DTG Gang - Grésiblues,2026-07-02 22:00,2026-07-02 23:30,Europe/Paris,Montbonnot St Martin,,"2ème concert - Blues, blues rock, soul blues",,,
+gb2026-10@gresiblues,approved,Festival,🎤,Kathy Boyé & The DTG Gang - Grésiblues,2026-07-02 22:00,2026-07-02 23:30,Europe/Paris,Montbonnot St Martin,,"2ème concert - Blues, blues rock, soul blues",,,
 euroc-vendredi-2026@all,approved,Festival,🎤,Eurockéennes - Vendredi 3 juillet (rap/électro),2026-07-03,2026-07-03,Europe/Paris,Presqu'île du Malsaucy,,"Journée rap/électro : Orelsan, Anetha, Vald x Vladimir Cauchemar x Todiefor, Josman, Alonzo. Horaires précis par scène non publiés au moment de la recherche.
 🎤 Têtes d'affiche : Orelsan, Vald x Vladimir Cauchemar x Todiefor, Josman, Anetha.",,,
 ewc2026-suzuka@endurance,approved,Mécanique,🏍️,EWC – 8h de Suzuka (Moto),2026-07-03 00:00,2026-07-05 23:00,Asia/Tokyo,Suzuka Circuit,,"Championnat du Monde FIM EWC 2026
@@ -1831,8 +1831,8 @@ planerfest-vendredi-2026@all,approved,Festival,🎤,Plane'R Fest - Vendredi 3 ju
 cdm2026-16e-14@claude,approved,Football,⚽️ 🇦🇺,Australie 1-1 (t.a.b. 2-4) 🇪🇬 Égypte [16e],2026-07-03 20:00,2026-07-03 22:00,Europe/Paris,États-Unis,,"Seizième de finale Coupe du monde 2026
 
 ✅ Résultat : Australie 1-1 (t.a.b. 2-4) Égypte",,,
-gb2026-11@gresiblues,approved,Concert,🎤,Dede Priest & Johnny Clark's Outlaws - Grésiblues,2026-07-03 21:00,2026-07-03 22:30,Europe/Paris,Crolles,,1er concert - Blues rock,,,
-gb2026-12@gresiblues,approved,Concert,🎤,Carolyn Wonderland - Grésiblues (clôture),2026-07-03 22:30,2026-07-03 23:55,Europe/Paris,Crolles,,"2ème concert - Blues, soul, tex-mex, rock'n'roll (USA)",,,
+gb2026-11@gresiblues,approved,Festival,🎤,Dede Priest & Johnny Clark's Outlaws - Grésiblues,2026-07-03 21:00,2026-07-03 22:30,Europe/Paris,Crolles,,1er concert - Blues rock,,,
+gb2026-12@gresiblues,approved,Festival,🎤,Carolyn Wonderland - Grésiblues (clôture),2026-07-03 22:30,2026-07-03 23:55,Europe/Paris,Crolles,,"2ème concert - Blues, soul, tex-mex, rock'n'roll (USA)",,,
 euroc-samedi-2026@all,approved,Festival,🎤,Eurockéennes - Samedi 4 juillet (rock/metal/électro),2026-07-04,2026-07-04,Europe/Paris,Presqu'île du Malsaucy,,"Enhancer (nu-metal français), Pulp, Nico Moreno + Anetha (hard techno nocturne sur La Plage). Journée la plus chargée selon les organisateurs.
 🎤 Têtes d'affiche : Pulp, Enhancer, Nico Moreno.",,,
 cdm2026-16e-15@claude,approved,Football,⚽️ 🇦🇷,Argentine 3-2 🇨🇻 Cap-Vert [16e],2026-07-04 00:00,2026-07-04 02:00,Europe/Paris,États-Unis,,"Seizième de finale Coupe du monde 2026
@@ -6385,7 +6385,7 @@ Dates du week-end (calendrier officiel).
 Horaires des courses non publiés (à confirmer). Diffusion : à confirmer.",,,"51.3569,0.2631"
 sx2027-r16@motos,approved,Mécanique,🏍️,Supercross 2027 – Manche 16/17 Denver,2027-05-01 18:30,2027-05-01 21:30,America/New_York,"Empower Field at Mile High, Denver (CO)",,"Heure locale = heure de la côte Est (ET) pour la diffusion ; en France, course dans la nuit de samedi à dimanche. Horaire à confirmer. Diffusion : Peacock (USA) ; diffuseur français à confirmer.",,,"39.7439,-105.0201"
 mxgp2027-r07@motos,approved,Mécanique,🏍️,MXGP 2027 – GP Chine (manche 7/20),2027-05-02,2027-05-02,Europe/Paris,Shanghai (Chine),,"Horaires locaux non publiés, à confirmer (courses le dimanche). Diffusion : MXGP-TV (streaming) ; chaîne TV française à confirmer.",,,"31.2304,121.4737"
-concert-nuits-sonores-20270505,approved,Concert,🎧,Nuits Sonores 2027 (24e édition),2027-05-05,2027-05-09,Europe/Paris,"Lyon (Les Grandes Locos, La Sucrière…)",https://www.technoairlines.com/festival/nuits-sonores-lyon-france-2027,Techno/house festival. Line-up not announced yet as of my source: pre-registration open.,,,
+concert-nuits-sonores-20270505,approved,Festival,🎧,Nuits Sonores 2027 (24e édition),2027-05-05,2027-05-09,Europe/Paris,"Lyon (Les Grandes Locos, La Sucrière…)",https://www.technoairlines.com/festival/nuits-sonores-lyon-france-2027,Techno/house festival. Line-up not announced yet as of my source: pre-registration open.,,,
 athle-dl-2027-doha,approved,Athlétisme,🏃💎,Diamond League 2027 – Doha (ouverture),2027-05-07,2027-05-08,Europe/Paris,Doha (Qatar),https://world-track.org/2026/11/meet-calender/,Première étape de la Diamond League 2027 (15 meetings).,,,"25.2630,51.4480"
 rugby-6nf-fra-wal-20270508,approved,Rugby,🏉,France 🇫🇷 – Pays de Galles (Six Nations féminin),2027-05-08,2027-05-09,Europe/Paris,France,https://sports.orange.fr/rugby/xv-de-france/article/tournoi-des-6-nations-2027-f-les-bleues-sont-deja-fixees-exclu-CNT000002pkZAF.html,"Stade et horaire pas encore annoncés.
 📺 Diffusion : France 2 et france.tv (France Télévisions)",,,
@@ -6414,7 +6414,10 @@ crunch-creator-match-20270522@events,approved,Esport,🏉🇫🇷,Crunch Creator
 Horaire à confirmer (en 2026 : village dès 18h, coup d'envoi 21h).",,,"44.8974,-0.5618"
 mxgp2027-r08@motos,approved,Mécanique,🏍️,MXGP 2027 – GP Portugal (manche 8/20),2027-05-23,2027-05-23,Europe/Paris,Águeda (Portugal),,"Horaires locaux non publiés, à confirmer (courses le dimanche). Diffusion : MXGP-TV (streaming) ; chaîne TV française à confirmer.",,,"40.5754,-8.4452"
 concert-fall-out-boy-a-day-to-remember-neck-deep-20270525,approved,Concert,🎸,Fall Out Boy + A Day to Remember + Neck Deep,2027-05-25,2027-05-25,Europe/Paris,"LDLC Arena, Décines (Lyon)",https://www.songkick.com/metro-areas/28889-france-lyon/genre/rock,"Time not published in my source: all-day placeholder, check the ticket.",,,"45.7874,4.9544"
+uci-dh27-r01-lou-q@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.1 Qualif — France 🇫🇷 Loudenvielle-Peyragudes,2027-05-29 13:00,2027-05-29 14:30,Europe/Paris,"Loudenvielle-Peyragudes, Hautes-Pyrénées, France",,"UCI MTB Downhill World Cup 2027 — Manche 1/8 Lieu : Loudenvielle-Peyragudes, Hautes-Pyrénées, France. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). ⏱ QUALIFICATIONS (heure estimée d'après 2026).",,,"42.7889,0.4"
 mxgp2027-r09@motos,approved,Mécanique,🏍️,MXGP 2027 – GP France (manche 9/20),2027-05-30 12:05,2027-05-30 16:45,Europe/Paris,Saint-Jean-d'Angély (17),,"Courses du dimanche : MX2 manche 1 ~12h05, MXGP manche 1 ~13h05, MX2 manche 2 ~15h00, MXGP manche 2 ~16h00 (heure de Paris, d'après le format 2026 ; horaires 2027 à confirmer). Diffusion : MXGP-TV (streaming) ; chaîne TV française à confirmer.",,,"45.9467,-0.5167"
+uci-dh27-r01-lou-fw@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.1 Finale Women Elite — France 🇫🇷 Loudenvielle-Peyragudes,2027-05-30 13:00,2027-05-30 14:00,Europe/Paris,"Loudenvielle-Peyragudes, Hautes-Pyrénées, France",,"UCI MTB Downhill World Cup 2027 — Manche 1/8 Lieu : Loudenvielle-Peyragudes, Hautes-Pyrénées, France. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). 🏆 FINALE WOMEN ELITE (heure estimée d'après 2026).",,,"42.7889,0.4"
+uci-dh27-r01-lou-fm@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.1 Finale Men Elite — France 🇫🇷 Loudenvielle-Peyragudes,2027-05-30 14:10,2027-05-30 15:10,Europe/Paris,"Loudenvielle-Peyragudes, Hautes-Pyrénées, France",,"UCI MTB Downhill World Cup 2027 — Manche 1/8 Lieu : Loudenvielle-Peyragudes, Hautes-Pyrénées, France. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). 🏆 FINALE MEN ELITE (heure estimée d'après 2026).",,,"42.7889,0.4"
 wsbk2027-r06@motos,approved,Mécanique,🏍️,WorldSBK – Manche 6/12 Tchéquie (Most),2027-06-04,2027-06-06,Europe/Prague,Autodrom Most,,"Championnat du monde Superbike 2027 – Manche 6/12 (Tchéquie)
 Week-end du vendredi au dimanche, avec WorldSSP. Calendrier provisoire publié le 1er octobre 2026.
 Horaires des courses non publiés (à confirmer). Diffusion : à confirmer.",,,"50.5330,13.6050"
@@ -6446,12 +6449,15 @@ tt2027-2027-06-12@motos,approved,Mécanique,🏍️,Isle of Man TT – Sidecar T
 Sidecar TT, course 2 (2 tours) et Sportbike TT, course 2 (4 tours).
 Essais : 31 mai – 4 juin. Jours de réserve : lundi 7 et jeudi 10 juin. Programme dépendant de la météo.
 Horaires des courses non publiés (à confirmer). Diffusion : à confirmer.",,,"54.1685,-4.4740"
+uci-dh27-r02-leo-q@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.2 Qualif — Autriche 🇦🇹 Leogang,2027-06-12 13:00,2027-06-12 14:30,Europe/Paris,"Saalfelden-Leogang, Autriche",,"UCI MTB Downhill World Cup 2027 — Manche 2/8 Lieu : Saalfelden-Leogang, Autriche. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). ⏱ QUALIFICATIONS (heure estimée d'après 2026).",,,"47.4333,12.7333"
 wec2027-lemans@24hlemans,approved,Mécanique,🏁,Le Mans 2027 – LA COURSE (24h),2027-06-12 16:00,2027-06-13 16:00,Europe/Paris,Circuit de la Sarthe,,"95e 24 Heures du Mans – Manche 5/9 du FIA WEC 2027
 Départ : samedi 12 juin à 16h00 (horaire habituel, à confirmer)
 Arrivée prévue : dimanche 13 juin ~16h00
 Semaine de course : 9-13 juin. Journée test : 6 juin.
 Diffusion : à confirmer.",,,"47.9560,0.2070"
 mxgp2027-r10@motos,approved,Mécanique,🏍️,MXGP 2027 – GP Lettonie (manche 10/20),2027-06-13,2027-06-13,Europe/Paris,Ķegums (Lettonie),,"Horaires locaux non publiés, à confirmer (courses le dimanche). Diffusion : MXGP-TV (streaming) ; chaîne TV française à confirmer.",,,"56.7454,24.7189"
+uci-dh27-r02-leo-fw@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.2 Finale Women Elite — Autriche 🇦🇹 Leogang,2027-06-13 13:00,2027-06-13 14:00,Europe/Paris,"Saalfelden-Leogang, Autriche",,"UCI MTB Downhill World Cup 2027 — Manche 2/8 Lieu : Saalfelden-Leogang, Autriche. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). 🏆 FINALE WOMEN ELITE (heure estimée d'après 2026).",,,"47.4333,12.7333"
+uci-dh27-r02-leo-fm@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.2 Finale Men Elite — Autriche 🇦🇹 Leogang,2027-06-13 14:10,2027-06-13 15:10,Europe/Paris,"Saalfelden-Leogang, Autriche",,"UCI MTB Downhill World Cup 2027 — Manche 2/8 Lieu : Saalfelden-Leogang, Autriche. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). 🏆 FINALE MEN ELITE (heure estimée d'après 2026).",,,"47.4333,12.7333"
 hellfest-2027@festivals,approved,Festival,🤘,Hellfest 2027 (20e édition),2027-06-17,2027-06-20,Europe/Paris,Clisson (44),https://www.hellfest.fr,"308 groupes, 10 scènes.
 🎤 Têtes d'affiche : Gojira, Blink-182, Evanescence, Faith No More, Mötley Crüe, Judas Priest, Parkway Drive. Horaires par jour à confirmer.",,,"47.0867,-1.2817"
 freemusic-2027@festivals,approved,Festival,🎤,Free Music Festival 2027,2027-06-18,2027-06-19,Europe/Paris,Montendre (17),,Têtes d'affiche : non annoncées. Dates à confirmer.,,,"45.2736,-0.4"
@@ -6459,7 +6465,10 @@ utmb-ws-2027-trail-du-saint-jacques,approved,Athlétisme,🏔️🏃,Trail du Sa
 wsbk2027-r07@motos,approved,Mécanique,🏍️,WorldSBK – Manche 7/12 Émilie-Romagne (Misano),2027-06-18,2027-06-20,Europe/Rome,Misano World Circuit Marco Simoncelli,,"Championnat du monde Superbike 2027 – Manche 7/12 (Émilie-Romagne)
 Week-end du vendredi au dimanche, avec WorldSSP. Calendrier provisoire publié le 1er octobre 2026.
 Horaires des courses non publiés (à confirmer). Diffusion : à confirmer.",,,"43.9614,12.6844"
+uci-dh27-r03-leg-q@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.3 Qualif — France 🇫🇷 Les Gets,2027-06-19 13:00,2027-06-19 14:30,Europe/Paris,"Les Gets, Haute-Savoie, France",,"UCI MTB Downhill World Cup 2027 — Manche 3/8 Lieu : Les Gets, Haute-Savoie, France. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). ⏱ QUALIFICATIONS (heure estimée d'après 2026).",,,"46.1585,6.6697"
 mxgp2027-r11@motos,approved,Mécanique,🏍️,MXGP 2027 – GP Allemagne (manche 11/20),2027-06-20 12:05,2027-06-20 16:45,Europe/Paris,Teutschenthal (Allemagne),,"Courses du dimanche : MX2 manche 1 ~12h05, MXGP manche 1 ~13h05, MX2 manche 2 ~15h00, MXGP manche 2 ~16h00 (heure de Paris, d'après le format 2026 ; horaires 2027 à confirmer). Diffusion : MXGP-TV (streaming) ; chaîne TV française à confirmer.",,,"51.4667,11.8"
+uci-dh27-r03-leg-fw@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.3 Finale Women Elite — France 🇫🇷 Les Gets,2027-06-20 13:00,2027-06-20 14:00,Europe/Paris,"Les Gets, Haute-Savoie, France",,"UCI MTB Downhill World Cup 2027 — Manche 3/8 Lieu : Les Gets, Haute-Savoie, France. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). 🏆 FINALE WOMEN ELITE (heure estimée d'après 2026).",,,"46.1585,6.6697"
+uci-dh27-r03-leg-fm@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.3 Finale Men Elite — France 🇫🇷 Les Gets,2027-06-20 14:10,2027-06-20 15:10,Europe/Paris,"Les Gets, Haute-Savoie, France",,"UCI MTB Downhill World Cup 2027 — Manche 3/8 Lieu : Les Gets, Haute-Savoie, France. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). 🏆 FINALE MEN ELITE (heure estimée d'après 2026).",,,"46.1585,6.6697"
 gtwc2027-r4-spa24@endurance,approved,Mécanique,🏎️,GT World Challenge Europe – CrowdStrike 24 Heures de Spa (Auto),2027-06-23,2027-06-27,Europe/Brussels,Circuit de Spa-Francorchamps,,"GT World Challenge Europe 2027 (Endurance)
 Manche 4/10 – Endurance Cup, 79e édition. Semaine 23-27 juin (24-27 selon une autre source). Course : samedi 26 – dimanche 27 juin. Test 15-16 juin, Spa Speedweek 18-20 juin.
 Dates du week-end (calendrier officiel).
@@ -6482,15 +6491,18 @@ Créneau indicatif : les horaires officiels de 2027 ne sont pas encore publiés 
 📺 Diffusion : France Télévisions (France 2 / France 3, france.tv) ; Eurosport (à confirmer pour 2027)",,,"55.9533,-3.1883"
 athle-fra-running-vertical-20270703,approved,Athlétisme,🏃,Championnats de France – course verticale,2027-07-03,2027-07-03,Europe/Paris,Arrens-Marsous (Occitanie),https://www.athle.fr,"Championnats de France de running, saison 2026/2027. Horaires non communiqués : placé sur la journée.",,,"42.9573,-0.2180"
 trail-monteynard-2027,approved,Athlétisme,🏔️🏃,Trail des Passerelles du Monteynard 2027,2027-07-03,2027-07-11,Europe/Paris,Treffort / La Mure (Isère),https://werun.world/?p=22981,"Semaine de courses du 3 au 11 juillet 2027 (12 à 59 km). Dimanche 11 juillet : 40 km à 5h00 depuis La Mure, 27 km à 7h15. Arrivée à la base nautique de Monteynard. Dates à confirmer par l'organisation.",,,"44.9650,5.7300"
+uci-dh27-r04-thu-q@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.4 Qualif — Italie 🇮🇹 La Thuile,2027-07-03 13:00,2027-07-03 14:30,Europe/Paris,"La Thuile, Vallée d'Aoste, Italie",,"UCI MTB Downhill World Cup 2027 — Manche 4/8 Lieu : La Thuile, Vallée d'Aoste, Italie. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). ⏱ QUALIFICATIONS (heure estimée d'après 2026).",,,"45.7167,6.95"
 tdf-2027-e02,approved,Cyclisme,🚴,Tour de France 2027 – Étape 2 : Keswick › Liverpool,2027-07-03 13:30,2027-07-03 17:30,Europe/London,Départ : Keswick,https://allovoyages.fr/mags/tour-de-france-2027/,"223 km, accidentée.
 Créneau indicatif : les horaires officiels de 2027 ne sont pas encore publiés (« Horaires » sur la page de l'étape, site officiel). À confirmer.
 📺 Diffusion : France Télévisions (France 2 / France 3, france.tv) ; Eurosport (à confirmer pour 2027)",,,"54.6013,-3.1347"
 athle-fra-running-montagne-20270704,approved,Athlétisme,🏃,Championnats de France – course en montagne,2027-07-04,2027-07-04,Europe/Paris,Arrens-Marsous (Occitanie),https://www.athle.fr,"Championnats de France de running, saison 2026/2027. Horaires non communiqués : placé sur la journée.",,,"42.9573,-0.2180"
 ewc2027-suzuka-8h@endurance,approved,Mécanique,🏍️,EWC – 8 Heures de Suzuka,2027-07-04 11:30,2027-07-04 19:30,Asia/Tokyo,Suzuka Circuit,,"FIM EWC 2027 – Manche 4/5
 Week-end : 2-4 juillet. Course le dimanche 4 juillet, départ habituel vers 11h30 heure du Japon (04h30 à Paris), à confirmer. Diffusion : à confirmer.",,,"34.8431,136.5407"
+uci-dh27-r04-thu-fw@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.4 Finale Women Elite — Italie 🇮🇹 La Thuile,2027-07-04 13:00,2027-07-04 14:00,Europe/Paris,"La Thuile, Vallée d'Aoste, Italie",,"UCI MTB Downhill World Cup 2027 — Manche 4/8 Lieu : La Thuile, Vallée d'Aoste, Italie. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). 🏆 FINALE WOMEN ELITE (heure estimée d'après 2026).",,,"45.7167,6.95"
 tdf-2027-e03,approved,Cyclisme,🚴,Tour de France 2027 – Étape 3 : Welshpool › Cardiff,2027-07-04 13:30,2027-07-04 17:30,Europe/London,Départ : Welshpool,https://allovoyages.fr/mags/tour-de-france-2027/,"223 km, accidentée.
 Créneau indicatif : les horaires officiels de 2027 ne sont pas encore publiés (« Horaires » sur la page de l'étape, site officiel). À confirmer.
 📺 Diffusion : France Télévisions (France 2 / France 3, france.tv) ; Eurosport (à confirmer pour 2027)",,,"52.6600,-3.1460"
+uci-dh27-r04-thu-fm@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.4 Finale Men Elite — Italie 🇮🇹 La Thuile,2027-07-04 14:10,2027-07-04 15:10,Europe/Paris,"La Thuile, Vallée d'Aoste, Italie",,"UCI MTB Downhill World Cup 2027 — Manche 4/8 Lieu : La Thuile, Vallée d'Aoste, Italie. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). 🏆 FINALE MEN ELITE (heure estimée d'après 2026).",,,"45.7167,6.95"
 tdf-2027-repos1,approved,Cyclisme,🚴,Tour de France 2027 – Jour de repos 1 (Cherbourg-en-Cotentin),2027-07-05,2027-07-06,Europe/Paris,Cherbourg-en-Cotentin,https://allovoyages.fr/mags/tour-de-france-2027/,"Jour de repos.
 📺 Diffusion : France Télévisions (France 2 / France 3, france.tv) ; Eurosport (à confirmer pour 2027)",,,
 tdf-2027-e04,approved,Cyclisme,🚴,Tour de France 2027 – Étape 4 : Cherbourg-en-Cotentin › Cherbourg-en-Cotentin,2027-07-06 13:30,2027-07-06 17:30,Europe/Paris,Départ : Cherbourg-en-Cotentin,https://allovoyages.fr/mags/tour-de-france-2027/,"171 km, accidentée (boucle).
@@ -6499,8 +6511,7 @@ Créneau indicatif : les horaires officiels de 2027 ne sont pas encore publiés 
 tdf-2027-e05,approved,Cyclisme,🚴,Tour de France 2027 – Étape 5 : Pontorson › Plumelec,2027-07-07 13:30,2027-07-07 17:30,Europe/Paris,Départ : Pontorson,https://allovoyages.fr/mags/tour-de-france-2027/,"178 km, accidentée.
 Créneau indicatif : les horaires officiels de 2027 ne sont pas encore publiés (« Horaires » sur la page de l'étape, site officiel). À confirmer.
 📺 Diffusion : France Télévisions (France 2 / France 3, france.tv) ; Eurosport (à confirmer pour 2027)",,,"48.5520,-1.5120"
-concert-musilac-20270708,approved,Concert,🎧,Musilac 2027 (David Guetta le dimanche 11),2027-07-08,2027-07-11,Europe/Paris,Aix-les-Bains (Riviera des Alpes),https://www.sortiraparis.com/en/getaways-from-paris/southeast/articles/50323-musilac-david-guetta-to-headline-the-2027-edition,"First headliner announced: David Guetta, Sunday July 11. Full line-up was due Oct 22: check musilac.com.",,,"45.6886,5.9153"
-musilac-2027@festivals,approved,Festival,🎤,Musilac 2027,2027-07-08,2027-07-11,Europe/Paris,Aix-les-Bains (73),,"Têtes d'affiche : non annoncées (première annonce attendue autour du 22 octobre 2026, non retrouvée).",,,"45.6886,5.9153"
+concert-musilac-20270708,approved,Festival,🎧,Musilac 2027 (David Guetta le dimanche 11),2027-07-08,2027-07-11,Europe/Paris,Aix-les-Bains (Riviera des Alpes),https://www.sortiraparis.com/en/getaways-from-paris/southeast/articles/50323-musilac-david-guetta-to-headline-the-2027-edition,"First headliner announced: David Guetta, Sunday July 11. Full line-up was due Oct 22: check musilac.com.",,,"45.6886,5.9153"
 tdf-2027-e06,approved,Cyclisme,🚴,Tour de France 2027 – Étape 6 : Vannes › Angers,2027-07-08 13:30,2027-07-08 17:30,Europe/Paris,Départ : Vannes,https://allovoyages.fr/mags/tour-de-france-2027/,"193 km, accidentée.
 Créneau indicatif : les horaires officiels de 2027 ne sont pas encore publiés (« Horaires » sur la page de l'étape, site officiel). À confirmer.
 📺 Diffusion : France Télévisions (France 2 / France 3, france.tv) ; Eurosport (à confirmer pour 2027)",,,"47.6582,-2.7608"
@@ -6512,6 +6523,7 @@ Horaires des courses non publiés (à confirmer). Diffusion : à confirmer.",,,"
 tdf-2027-e07,approved,Cyclisme,🚴,Tour de France 2027 – Étape 7 : Blois › Chambord,2027-07-09 13:00,2027-07-09 18:00,Europe/Paris,Départ : Blois,https://allovoyages.fr/mags/tour-de-france-2027/,"38 km, contre-la-montre individuel.
 Créneau indicatif : les horaires officiels de 2027 ne sont pas encore publiés (« Horaires » sur la page de l'étape, site officiel). À confirmer.
 📺 Diffusion : France Télévisions (France 2 / France 3, france.tv) ; Eurosport (à confirmer pour 2027)",,,"47.5861,1.3359"
+uci-dh27-r05-and-q@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.5 Qualif — Andorre 🇦🇩 Pal Arinsal,2027-07-10 13:00,2027-07-10 14:30,Europe/Paris,"Pal Arinsal, Andorre",,"UCI MTB Downhill World Cup 2027 — Manche 5/8 Lieu : Pal Arinsal, Andorre. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). ⏱ QUALIFICATIONS (heure estimée d'après 2026).",,,"42.5719,1.4833"
 tdf-2027-e08,approved,Cyclisme,🚴,Tour de France 2027 – Étape 8 : Bourges › Le Creusot,2027-07-10 13:30,2027-07-10 17:30,Europe/Paris,Départ : Bourges,https://allovoyages.fr/mags/tour-de-france-2027/,"224 km, accidentée.
 Créneau indicatif : les horaires officiels de 2027 ne sont pas encore publiés (« Horaires » sur la page de l'étape, site officiel). À confirmer.
 📺 Diffusion : France Télévisions (France 2 / France 3, france.tv) ; Eurosport (à confirmer pour 2027)",,,"47.0810,2.3987"
@@ -6519,9 +6531,11 @@ wec2027-saopaulo@endurance,approved,Mécanique,🏎️,WEC – 6h de São Paulo 
 Rolex 6 Heures de São Paulo
 Interlagos, Brésil
 Week-end : 9-11 juillet. Horaire à confirmer. Diffusion : à confirmer.",,,"-23.7036,-46.6997"
+uci-dh27-r05-and-fw@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.5 Finale Women Elite — Andorre 🇦🇩 Pal Arinsal,2027-07-11 13:00,2027-07-11 14:00,Europe/Paris,"Pal Arinsal, Andorre",,"UCI MTB Downhill World Cup 2027 — Manche 5/8 Lieu : Pal Arinsal, Andorre. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). 🏆 FINALE WOMEN ELITE (heure estimée d'après 2026).",,,"42.5719,1.4833"
 tdf-2027-e09,approved,Cyclisme,🚴,Tour de France 2027 – Étape 9 : Villars-les-Dombes Parc des Oiseaux › Grand Colombier,2027-07-11 13:30,2027-07-11 17:30,Europe/Paris,Départ : Villars-les-Dombes Parc des Oiseaux,https://allovoyages.fr/mags/tour-de-france-2027/,"162 km, montagne.
 Créneau indicatif : les horaires officiels de 2027 ne sont pas encore publiés (« Horaires » sur la page de l'étape, site officiel). À confirmer.
 📺 Diffusion : France Télévisions (France 2 / France 3, france.tv) ; Eurosport (à confirmer pour 2027)",,,"45.9972,5.0300"
+uci-dh27-r05-and-fm@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.5 Finale Men Elite — Andorre 🇦🇩 Pal Arinsal,2027-07-11 14:10,2027-07-11 15:10,Europe/Paris,"Pal Arinsal, Andorre",,"UCI MTB Downhill World Cup 2027 — Manche 5/8 Lieu : Pal Arinsal, Andorre. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). 🏆 FINALE MEN ELITE (heure estimée d'après 2026).",,,"42.5719,1.4833"
 tdf-2027-repos2,approved,Cyclisme,🚴,Tour de France 2027 – Jour de repos 2 (Haute-Savoie),2027-07-12,2027-07-13,Europe/Paris,Haute-Savoie,https://allovoyages.fr/mags/tour-de-france-2027/,"Jour de repos.
 📺 Diffusion : France Télévisions (France 2 / France 3, france.tv) ; Eurosport (à confirmer pour 2027)",,,
 tdf-2027-e10,approved,Cyclisme,🚴,Tour de France 2027 – Étape 10 : Annecy › Sallanches,2027-07-13 13:30,2027-07-13 17:30,Europe/Paris,Départ : Annecy,https://allovoyages.fr/mags/tour-de-france-2027/,"171 km, montagne.
@@ -6578,15 +6592,19 @@ Horaires des courses non publiés (à confirmer). Diffusion : à confirmer.",,,"
 mxgp2027-r14@motos,approved,Mécanique,🏍️,MXGP 2027 – GP Flandres (manche 14/20),2027-08-01 12:05,2027-08-01 16:45,Europe/Paris,Lommel (Belgique),,"Courses du dimanche : MX2 manche 1 ~12h05, MXGP manche 1 ~13h05, MX2 manche 2 ~15h00, MXGP manche 2 ~16h00 (heure de Paris, d'après le format 2026 ; horaires 2027 à confirmer). Diffusion : MXGP-TV (streaming) ; chaîne TV française à confirmer.",,,"51.2307,5.3136"
 utmb-ws-2027-kat100,approved,Athlétisme,🏔️🏃,KAT100 by UTMB (UTMB World Series),2027-08-05,2027-08-07,Europe/Paris,Autriche,https://www.utmb.es/fr/utmb-2027,"Étape UTMB World Series 2027 · Autriche. Dates du calendrier officiel (consulté le 20 novembre 2026), à confirmer. Plusieurs distances sur le week-end ; l'épreuve reine est généralement la plus longue.",,,
 mxgp2027-r15@motos,approved,Mécanique,🏍️,MXGP 2027 – GP Suède (manche 15/20),2027-08-15 12:05,2027-08-15 16:45,Europe/Paris,Uddevalla (Suède),,"Courses du dimanche : MX2 manche 1 ~12h05, MXGP manche 1 ~13h05, MX2 manche 2 ~15h00, MXGP manche 2 ~16h00 (heure de Paris, d'après le format 2026 ; horaires 2027 à confirmer). Diffusion : MXGP-TV (streaming) ; chaîne TV française à confirmer.",,,"58.3498,11.9424"
+uci-dh27-r06-len-q@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.6 Qualif — Suisse 🇨🇭 Lenzerheide,2027-08-21 13:00,2027-08-21 14:30,Europe/Paris,"Lenzerheide, Grisons, Suisse",,"UCI MTB Downhill World Cup 2027 — Manche 6/8 Lieu : Lenzerheide, Grisons, Suisse. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). ⏱ QUALIFICATIONS (heure estimée d'après 2026).",,,"46.7333,9.5583"
 utmb-mb-2027-mcc,approved,Athlétisme,🏔️🏃,HOKA UTMB Mont-Blanc 2027 – MCC,2027-08-22,2027-08-22,Europe/Paris,Chamonix-Mont-Blanc (France),https://reference-trail.fr/utmb-2027-nouvelles-dates-du-22-au-28-aout-lutmb-part-le-mercredi/,Départ le dimanche 22 août. Semaine du 22 au 28 août 2027. Horaire exact à confirmer.,,,"45.9237,6.8694"
 utmb-mb-2027-ptl,approved,Athlétisme,🏔️🏃,HOKA UTMB Mont-Blanc 2027 – PTL (course par équipes),2027-08-22,2027-08-28,Europe/Paris,Chamonix-Mont-Blanc (France),https://reference-trail.fr/utmb-2027-nouvelles-dates-du-22-au-28-aout-lutmb-part-le-mercredi/,"Départ le dimanche 22 août, arrivée jusqu'au 28. Semaine du 22 au 28 août 2027. Horaire exact à confirmer.",,,"45.9237,6.8694"
 utmb-mb-2027-tds,approved,Athlétisme,🏔️🏃,HOKA UTMB Mont-Blanc 2027 – TDS,2027-08-22,2027-08-24,Europe/Paris,Chamonix-Mont-Blanc (France),https://reference-trail.fr/utmb-2027-nouvelles-dates-du-22-au-28-aout-lutmb-part-le-mercredi/,Départ le dimanche 22 août. Semaine du 22 au 28 août 2027. Horaire exact à confirmer.,,,"45.9237,6.8694"
 mxgp2027-r16@motos,approved,Mécanique,🏍️,MXGP 2027 – GP Pays-Bas (manche 16/20),2027-08-22 12:05,2027-08-22 16:45,Europe/Paris,Arnhem (Pays-Bas),,"Courses du dimanche : MX2 manche 1 ~12h05, MXGP manche 1 ~13h05, MX2 manche 2 ~15h00, MXGP manche 2 ~16h00 (heure de Paris, d'après le format 2026 ; horaires 2027 à confirmer). Diffusion : MXGP-TV (streaming) ; chaîne TV française à confirmer.",,,"51.9851,5.8987"
+uci-dh27-r06-len-fw@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.6 Finale Women Elite — Suisse 🇨🇭 Lenzerheide,2027-08-22 13:00,2027-08-22 14:00,Europe/Paris,"Lenzerheide, Grisons, Suisse",,"UCI MTB Downhill World Cup 2027 — Manche 6/8 Lieu : Lenzerheide, Grisons, Suisse. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). 🏆 FINALE WOMEN ELITE (heure estimée d'après 2026).",,,"46.7333,9.5583"
+uci-dh27-r06-len-fm@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.6 Finale Men Elite — Suisse 🇨🇭 Lenzerheide,2027-08-22 14:10,2027-08-22 15:10,Europe/Paris,"Lenzerheide, Grisons, Suisse",,"UCI MTB Downhill World Cup 2027 — Manche 6/8 Lieu : Lenzerheide, Grisons, Suisse. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). 🏆 FINALE MEN ELITE (heure estimée d'après 2026).",,,"46.7333,9.5583"
 utmb-mb-2027-etc,approved,Athlétisme,🏔️🏃,HOKA UTMB Mont-Blanc 2027 – ETC,2027-08-23,2027-08-24,Europe/Paris,Chamonix-Mont-Blanc (France),https://reference-trail.fr/utmb-2027-nouvelles-dates-du-22-au-28-aout-lutmb-part-le-mercredi/,Départ le lundi 23 août. Semaine du 22 au 28 août 2027. Horaire exact à confirmer.,,,"45.9237,6.8694"
 utmb-mb-2027-ycc,approved,Athlétisme,🏔️🏃,HOKA UTMB Mont-Blanc 2027 – YCC (course jeunes),2027-08-23,2027-08-23,Europe/Paris,Chamonix-Mont-Blanc (France),https://reference-trail.fr/utmb-2027-nouvelles-dates-du-22-au-28-aout-lutmb-part-le-mercredi/,Lundi 23 août. Semaine du 22 au 28 août 2027. Horaire exact à confirmer.,,,"45.9237,6.8694"
 athle-dl-2027-finale,approved,Athlétisme,🏃💎,Diamond League 2027 – finales,2027-08-25,2027-08-27,Europe/Paris,À confirmer,https://world-track.org/2026/11/meet-calender/,Finales les 25 et 26 août 2027.,,,
 utmb-mb-2027-ccc,approved,Athlétisme,🏔️🏃,HOKA UTMB Mont-Blanc 2027 – CCC (finale 100 km),2027-08-25,2027-08-26,Europe/Paris,Chamonix-Mont-Blanc (France),https://reference-trail.fr/utmb-2027-nouvelles-dates-du-22-au-28-aout-lutmb-part-le-mercredi/,"Départ de Courmayeur le mercredi 25 août au matin, environ 108 km. Finale du circuit UTMB World Series. Semaine du 22 au 28 août 2027. Horaire exact à confirmer.",,,"45.9237,6.8694"
 utmb-mb-2027-utmb,approved,Athlétisme,🏔️🏃,HOKA UTMB Mont-Blanc 2027 – UTMB (finale 100 miles),2027-08-25,2027-08-27,Europe/Paris,Chamonix-Mont-Blanc (France),https://reference-trail.fr/utmb-2027-nouvelles-dates-du-22-au-28-aout-lutmb-part-le-mercredi/,"Départ de Chamonix le mercredi 25 août en fin d'après-midi (heure à confirmer), environ 170 km. Finale du circuit UTMB World Series. Semaine du 22 au 28 août 2027. Horaire exact à confirmer.",,,"45.9237,6.8694"
+uci-worlds27-dh@ucimtb,approved,Cyclisme,🚵,Mondiaux UCI 2027 – VTT Descente (Les Gets),2027-08-26,2027-08-28,Europe/Paris,Les Gets (74),,"Championnats du monde UCI 2027 (Haute-Savoie Mont-Blanc, 24 août–5 sept). Dates précises à confirmer. Diffusion : France Télévisions. Finales les 27-28 août selon les sources.",,,"46.1585,6.6697"
 gtwc2027-r7-nurburgring@endurance,approved,Mécanique,🏎️,GT World Challenge Europe – 3 Heures du Nürburgring (Auto),2027-08-27,2027-08-29,Europe/Berlin,Nürburgring,,"GT World Challenge Europe 2027 (Endurance)
 Manche 7/10 – Endurance Cup (3 h).
 Dates du week-end (calendrier officiel).
@@ -6598,11 +6616,14 @@ Manche française.
 Horaires des courses non publiés (à confirmer). Diffusion : à confirmer.",,,"46.8642,3.1633"
 mxgp2027-r17@motos,approved,Mécanique,🏍️,MXGP 2027 – GP Turquie (manche 17/20),2027-09-05,2027-09-05,Europe/Paris,Afyonkarahisar (Turquie),,"Horaires locaux non publiés, à confirmer (courses le dimanche). Diffusion : MXGP-TV (streaming) ; chaîne TV française à confirmer.",,,"38.7507,30.5567"
 athle-wch-2027-beijing,approved,Athlétisme,🏃🏆,Championnats du monde d'athlétisme – Pékin,2027-09-10,2027-09-20,Europe/Paris,Pékin (Chine),https://en.wikipedia.org/wiki/2027_World_Athletics_Championships,Du 10 au 19 septembre 2027. Programme horaire publié le 12 novembre 2026.,,,"39.9042,116.4074"
+uci-dh27-r07-vds-q@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.7 Qualif — Italie 🇮🇹 Val di Sole,2027-09-11 13:00,2027-09-11 14:30,Europe/Paris,"Val di Sole, Trentin, Italie",,"UCI MTB Downhill World Cup 2027 — Manche 7/8 Lieu : Val di Sole, Trentin, Italie. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). ⏱ QUALIFICATIONS (heure estimée d'après 2026).",,,"46.3333,10.8667"
 mxgp2027-r18@motos,approved,Mécanique,🏍️,MXGP 2027 – GP Ziyang (manche 18/20),2027-09-12,2027-09-12,Europe/Paris,Ziyang (Chine),,"Horaires locaux non publiés, à confirmer (courses le dimanche). Diffusion : MXGP-TV (streaming) ; chaîne TV française à confirmer.",,,"30.12,104.64"
 wec2027-austin@endurance,approved,Mécanique,🏎️,WEC – Lone Star Le Mans (Auto),2027-09-12,2027-09-12,America/Chicago,"Circuit of The Americas, Austin",,"FIA WEC 2027 – Manche 7/9
 Lone Star Le Mans
 Austin, États-Unis
 Week-end : 10-12 septembre. Horaire à confirmer. Diffusion : à confirmer.",,,"30.1328,-97.6411"
+uci-dh27-r07-vds-fw@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.7 Finale Women Elite — Italie 🇮🇹 Val di Sole,2027-09-12 13:00,2027-09-12 14:00,Europe/Paris,"Val di Sole, Trentin, Italie",,"UCI MTB Downhill World Cup 2027 — Manche 7/8 Lieu : Val di Sole, Trentin, Italie. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). 🏆 FINALE WOMEN ELITE (heure estimée d'après 2026).",,,"46.3333,10.8667"
+uci-dh27-r07-vds-fm@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.7 Finale Men Elite — Italie 🇮🇹 Val di Sole,2027-09-12 14:10,2027-09-12 15:10,Europe/Paris,"Val di Sole, Trentin, Italie",,"UCI MTB Downhill World Cup 2027 — Manche 7/8 Lieu : Val di Sole, Trentin, Italie. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). 🏆 FINALE MEN ELITE (heure estimée d'après 2026).",,,"46.3333,10.8667"
 gtwc2027-r8-zandvoort@endurance,approved,Mécanique,🏎️,GT World Challenge Europe – Zandvoort (Auto),2027-09-17,2027-09-19,Europe/Amsterdam,Circuit Zandvoort,,"GT World Challenge Europe 2027 (Sprint)
 Manche 8/10 – Sprint Cup (2 courses d'1 h).
 Dates du week-end (calendrier officiel).
@@ -6621,6 +6642,8 @@ gtwc2027-r9-hungaroring@endurance,approved,Mécanique,🏎️,GT World Challenge
 Manche 9/10 – Sprint Cup, nouvelle finale Sprint (2 courses d'1 h).
 Dates du week-end (calendrier officiel).
 Horaires des courses non publiés (à confirmer). Diffusion : à confirmer.",,,"47.5789,19.2486"
+uci-dh27-r08-whi-q@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.8 Qualif — Canada 🇨🇦 Whistler,2027-10-02,2027-10-02,America/Vancouver,"Whistler Mountain Bike Park, Colombie-Britannique, Canada",,"UCI MTB Downhill World Cup 2027 — Manche 8/8 Lieu : Whistler Mountain Bike Park, Colombie-Britannique, Canada. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). ⏱ QUALIFICATIONS. Grande finale de saison.",,,"50.1163,-122.9574"
+uci-dh27-r08-whi-f@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.8 Finales Women + Men Elite — Canada 🇨🇦 Whistler,2027-10-03,2027-10-03,America/Vancouver,"Whistler Mountain Bike Park, Colombie-Britannique, Canada",,"UCI MTB Downhill World Cup 2027 — Manche 8/8 Lieu : Whistler Mountain Bike Park, Colombie-Britannique, Canada. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). 🏆 FINALES. Grande finale de saison.",,,"50.1163,-122.9574"
 mxgp2027-r20@motos,approved,Mécanique,🏍️,MXGP 2027 – GP Suisse (manche 20/20),2027-10-03 12:05,2027-10-03 16:45,Europe/Paris,Payerne (Suisse),,"Courses du dimanche : MX2 manche 1 ~12h05, MXGP manche 1 ~13h05, MX2 manche 2 ~15h00, MXGP manche 2 ~16h00 (heure de Paris, d'après le format 2026 ; horaires 2027 à confirmer). Diffusion : MXGP-TV (streaming) ; chaîne TV française à confirmer.",,,"46.82,6.94"
 concert-europe-20271008,approved,Concert,🎸,Europe,2027-10-08,2027-10-08,Europe/Paris,"Transbordeur, Villeurbanne",https://www.songkick.com/metro-areas/28889-france-lyon/genre/rock,"Time not published in my source: all-day placeholder, check the ticket.",,,"45.7843,4.8582"
 trail-gr-reunion-2027,approved,Athlétisme,🏔️🏃,Grand Raid de La Réunion – Diagonale des Fous,2027-10-14,2027-10-17,Europe/Paris,Saint-Pierre › Saint-Denis (La Réunion),https://www.journaldutrail.com/news/grand-raid-2027-rendez-vous-du-14-au-17-octobre-a-la-reunion.html,"Du jeudi 14 au dimanche 17 octobre 2027 (dates officialisées le 13 novembre 2026). Diagonale des Fous : environ 180 km, 10 000 m de D+. Heure de départ non publiée. Retrait des dossards le mercredi 13 octobre à Saint-Pierre.",,,"-21.3419,55.4778"

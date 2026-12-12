@@ -11,7 +11,7 @@ D5FEBDD7-6BE1-4128-8581-43D374415E68,approved,Sport,🏅,SuperBowl LIII,2019-02-
 44E0D524-28EB-41DF-AEEB-28261F8CD358,approved,Esport,🕹️,Rocket league E3,2019-06-12 14:00,2019-06-12 15:00,America/New_York,,,,,,
 33C63BAE-DBA7-499B-B920-BB0781A46D04,approved,Créateurs,🕹️,ZT TMCUP FINALE,2019-06-29,2019-06-29,Europe/Paris,,,,,,
 131B84E5-3ABC-4401-9144-2AEF9D401B7A,approved,Concert,🎤,Ivan show,2019-07-27 19:30,2019-07-27 20:30,America/New_York,,,,,,
-2FFB9B8A-47C9-48D3-9DB4-C8B7F91361E1,approved,Sport,🏅,Serbie/France - Demi Finale - Volley,2019-09-27 20:30,2019-09-27 21:30,Europe/Paris,,,,,,
+2FFB9B8A-47C9-48D3-9DB4-C8B7F91361E1,approved,Volley,🏐,Serbie/France - Demi Finale - Volley,2019-09-27 20:30,2019-09-27 21:30,Europe/Paris,,,,,,
 A7D889D6-69AD-4562-96EC-76124E1203E7,approved,Créateurs,🕹️,Popcorn,2019-11-05 18:00,2019-11-05 19:00,Europe/Paris,,,,,,
 654110FE-63CC-4667-9BEF-CABBB078FA28,approved,Créateurs,🕹️,Popcorn avec ZeratoR,2019-11-12 18:00,2019-11-12 19:00,Europe/Paris,,,,,,
 FA340794-4CB3-4ABE-86D1-0FCEB2152066,approved,Créateurs,🕹️,Popcorn avec Laink,2019-12-03 20:00,2019-12-03 22:30,Europe/Paris,,,,,,
@@ -1376,10 +1376,19 @@ Format : Best-of-5
 Adversaire : À déterminer selon résultats
 Lieu : Riot Games Arena, Berlin
 Notes : Heure exacte non encore confirmée — à vérifier sur lolesports.com",,,
+volley-vnl26-f-j01-20260603,approved,Volley,🏐,VNL F · France 1-3 Japon (J1),2026-06-03,,Europe/Paris,Québec,,"Ligue des nations féminine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : défaite de la France (1-3 côté France) (25-23, 12-25, 22-25, 13-25).",,,
 france-cotedivoire-04062026@cdm2026,approved,Football,🇫🇷,France 1-2 🇨🇮 Côte d'Ivoire – Amical,2026-06-04 15:10,2026-06-04 17:10,Europe/Paris,Stade de la Beaujoire - Nantes (France),,"Match amical de préparation à la Coupe du Monde 2026.
 Heure française : 15h10
 
 ✅ Résultat : France 1-2 Côte d'Ivoire (défaite)",,,
+volley-vnl26-f-j02-20260605,approved,Volley,🏐,VNL F · France 2-3 États-Unis (J2),2026-06-05,,Europe/Paris,Québec,,"Ligue des nations féminine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : défaite de la France (2-3 côté France) (21-25, 25-23, 25-27, 25-23, 11-15).",,,
+volley-vnl26-f-j03-20260606,approved,Volley,🏐,VNL F · Canada 3-1 France (J3),2026-06-06,,Europe/Paris,Québec,,"Ligue des nations féminine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : défaite de la France (1-3 côté France) (scores des sets non relevés).",,,
 F7E68A67-F6EB-4F4F-B82E-B5CCA3F316BB,approved,Cyclisme,🚲,BMX WC 2026 — Manche 1 | Sarrians 🇫🇷,2026-06-06,2026-06-06,Europe/Paris,"Sarrians, France",,"UCI BMX Racing World Cup 2026 — Manche 1
 Étape 1 sur 5
 
@@ -1425,6 +1434,9 @@ rlcs2v2-eu-ubqf2-20260606@rlcs,approved,Esport,🚗,RLCS 2v2 EU – KC vs M8 (UB
 Upper Bracket Quart de Finale
 Karmine Corp vs M8
 Bo5 | Stream : liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/2v2/Europe",,,
+volley-vnl26-f-j04-20260607,approved,Volley,🏐,VNL F · Ukraine 2-3 France (J4),2026-06-07,,Europe/Paris,Québec,,"Ligue des nations féminine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : victoire de la France (3-2 côté France) (25-18, 25-15, 20-25, 19-25, 10-15).",,,
 41972AFC-6878-4907-BE91-927C4F5B9F73,approved,Cyclisme,🚲,BMX WC 2026 — Manche 2 | Sarrians 🇫🇷,2026-06-07,2026-06-07,Europe/Paris,"Sarrians, France",,"UCI BMX Racing World Cup 2026 — Manche 2
 Étape 1 sur 5
 
@@ -1460,6 +1472,9 @@ france-irlandenord-08062026@cdm2026,approved,Football,🇫🇷,France 3-1 🏴 I
 Dernier test en France avant le départ pour Boston le 9 juin.
 
 ✅ Résultat : France 3-1 Irlande du Nord",,,
+volley-vnl26-m-j01-20260610,approved,Volley,🏐,VNL H · France 3-2 Italie (J1),2026-06-10,,Europe/Paris,Ottawa (Canada),,"Ligue des nations masculine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : victoire de la France 3-2 (scores des sets non relevés).",,,
 dl2026-oslo@diamondleague,approved,Athlétisme,🏃,Diamond League – Oslo Bislett Games 🇳🇴,2026-06-10 00:00,2026-06-10 23:00,Europe/Oslo,Stade Bislett,,"Wanda Diamond League 2026
 Oslo Bislett Games
 Stade Bislett, Oslo, Norvège",,,
@@ -1491,6 +1506,9 @@ wc2026-m02@fifa,approved,Football,⚽ 🇰🇷,Corée du Sud 2-1 🇨🇿 Tchéq
 lemans2026-el4@24hlemans,approved,Auto,🏎️,Le Mans 2026 – Essais Libres 4,2026-06-11 23:00,2026-06-12 01:00,Europe/Paris,Circuit de la Sarthe,,"24h Le Mans 2026 – Essais Libres 4
 #30 Duqueine Team | Oreca 07-Gibson | LMP2
 Pilotes : Doriane Pin / Julien Andlauer / Richard Verschoor",,,
+volley-vnl26-m-j02-20260612,approved,Volley,🏐,VNL H · France 1-3 Canada (J2),2026-06-12,,Europe/Paris,Ottawa (Canada),,"Ligue des nations masculine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : défaite de la France 1-3 (scores des sets non relevés).",,,
 wc2026-m03@fifa,approved,Football,⚽ 🇨🇦,Canada 1-1 🇧🇦 Bosnie-Herzégovine (Gr.B),2026-06-12 15:00,2026-06-12 17:00,America/New_York,BMO Field,,✅ Résultat : Canada 1-1 Bosnie-Herzégovine,,,
 mdi2026-s1finals-d1@mdi2026,approved,Esport,🔴,MDI Season 1 Finals – Jour 1 | 12 juin,2026-06-12 18:00,2026-06-13 00:00,Europe/Paris,En ligne – Tournament Realms,,"MDI Midnight Season 1 – Season 1 Finals (Jour 1)
 Date : vendredi 12 juin 2026
@@ -1505,6 +1523,9 @@ Objectif : les 4 meilleures équipes (dont au moins 1 chinoise) se qualifient po
 
 📺 LIVE sur twitch.tv/warcraft et YouTube Warcraft",,,
 wc2026-m04@fifa,approved,Football,⚽ 🇺🇸,USA 4-1 🇵🇾 Paraguay (Gr.D),2026-06-12 21:00,2026-06-12 23:00,America/New_York,SoFi Stadium,,✅ Résultat : USA 4-1 Paraguay,,,
+volley-vnl26-m-j03-20260613,approved,Volley,🏐,VNL H · France 0-3 Turquie (J3),2026-06-13,,Europe/Paris,Ottawa (Canada),,"Ligue des nations masculine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : défaite de la France 0-3 (scores des sets non relevés).",,,
 549BF03F-7005-4623-9FE9-A714FCB1224B,approved,Cyclisme,🚲,BMX WC 2026 — Manche 3 | Papendal 🇳🇱,2026-06-13,2026-06-13,Europe/Paris,"Papendal, Arnhem, Pays-Bas",,"UCI BMX Racing World Cup 2026 — Manche 3
 Étape 2 sur 5
 
@@ -1557,6 +1578,9 @@ Probabilités de victoire :
 ✅ Résultat : Knicks 94-90 Spurs — Knicks champions 4-1 (1er titre depuis 1973), Brunson MVP",,,
 wc2026-m07@fifa,approved,Football,⚽ 🇭🇹,Haïti 0-1 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Écosse (Gr.C),2026-06-13 21:00,2026-06-13 23:00,America/New_York,Gillette Stadium,,✅ Résultat : Haïti 0-1 Écosse,,,
 wc2026-m08@fifa,approved,Football,⚽ 🇦🇺,Australie 2-0 🇹🇷 Turquie (Gr.D),2026-06-14 00:00,2026-06-14 02:00,America/New_York,BC Place,,✅ Résultat : Australie 2-0 Turquie,,,
+volley-vnl26-m-j04-20260614,approved,Volley,🏐,VNL H · France 1-3 Allemagne (J4),2026-06-14,,Europe/Paris,Ottawa (Canada),,"Ligue des nations masculine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : défaite de la France 1-3 (38-40, 25-19, 20-25, 22-25).",,,
 B1A415D2-A331-4460-8D93-358D951892CA,approved,Cyclisme,🚲,BMX WC 2026 — Manche 4 | Papendal 🇳🇱,2026-06-14,2026-06-14,Europe/Paris,"Papendal, Arnhem, Pays-Bas",,"UCI BMX Racing World Cup 2026 — Manche 4
 Étape 2 sur 5
 
@@ -1605,15 +1629,24 @@ wc2026-m17@fifa,approved,Football,⚽ ⭐🇫🇷,France 3-1 🇸🇳 Sénégal 
 wc2026-m18@fifa,approved,Football,⚽ 🇮🇶,Irak 1-4 🇳🇴 Norvège (Gr.I),2026-06-16 18:00,2026-06-16 20:00,America/New_York,Gillette Stadium,,✅ Résultat : Irak 1-4 Norvège,,,
 wc2026-m19@fifa,approved,Football,⚽ 🇦🇷,Argentine 3-0 🇩🇿 Algérie (Gr.J),2026-06-16 21:00,2026-06-16 23:00,America/New_York,Arrowhead Stadium,,✅ Résultat : Argentine 3-0 Algérie,,,
 wc2026-m20@fifa,approved,Football,⚽ 🇦🇹,Autriche 3-1 🇯🇴 Jordanie (Gr.J),2026-06-17 00:00,2026-06-17 02:00,America/New_York,Levi's Stadium,,✅ Résultat : Autriche 3-1 Jordanie,,,
+volley-vnl26-f-j05-20260617,approved,Volley,🏐,VNL F · France 0-3 Brésil (J5),2026-06-17,,Europe/Paris,Ankara,,"Ligue des nations féminine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : défaite de la France (0-3 côté France) (22-25, 19-25, 15-25).",,,
 wc2026-m21@fifa,approved,Football,⚽ 🇵🇹,Portugal 1-1 🇨🇩 RD Congo (Gr.K),2026-06-17 13:00,2026-06-17 15:00,America/New_York,NRG Stadium,,✅ Résultat : Portugal 1-1 RD Congo,,,
 wc2026-m22@fifa,approved,Football,⚽ 🏴,󠁧󠁢󠁥󠁮󠁧󠁿 Angleterre 4-2 🇭🇷 Croatie (Gr.L),2026-06-17 16:00,2026-06-17 18:00,America/New_York,AT&T Stadium,,✅ Résultat : Angleterre 4-2 Croatie,,,
 wc2026-m23@fifa,approved,Football,⚽ 🇬🇭,Ghana 1-0 🇵🇦 Panama (Gr.L),2026-06-17 19:00,2026-06-17 21:00,America/New_York,BMO Field,,✅ Résultat : Ghana 1-0 Panama,,,
 wc2026-m24@fifa,approved,Football,⚽ 🇺🇿,Ouzbékistan 1-3 🇨🇴 Colombie (Gr.K),2026-06-17 22:00,2026-06-18 00:00,America/New_York,Estadio Azteca,,✅ Résultat : Ouzbékistan 1-3 Colombie,,,
 2B3CFF72-6F75-447E-8248-E5DB5D505E5D,approved,Festival,🎤,Hellfest 🤘,2026-06-18,2026-06-21,Europe/Paris,,,"🎤 Têtes d'affiche : Bring Me The Horizon (jeu.), Iron Maiden (ven.), Limp Bizkit (sam.), The Offspring (dim.), avec Deep Purple, Alice Cooper, Papa Roach, Megadeth.",,,
+volley-vnl26-f-j06-20260618,approved,Volley,🏐,VNL F · Turquie 3-0 France (J6),2026-06-18,,Europe/Paris,Ankara,,"Ligue des nations féminine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : défaite de la France (0-3 côté France) (25-17, 25-23, 25-20).",,,
 wc2026-m25@fifa,approved,Football,⚽ 🇨🇿,Tchéquie 1-1 🇿🇦 Afrique du Sud (Gr.A),2026-06-18 12:00,2026-06-18 14:00,America/New_York,Mercedes-Benz Stadium,,✅ Résultat : Tchéquie 1-1 Afrique du Sud,,,
 wc2026-m26@fifa,approved,Football,⚽ 🇨🇭,Suisse 4-1 🇧🇦 Bosnie-Herzégovine (Gr.B),2026-06-18 15:00,2026-06-18 17:00,America/New_York,SoFi Stadium,,✅ Résultat : Suisse 4-1 Bosnie-Herzégovine,,,
 wc2026-m27@fifa,approved,Football,⚽ 🇨🇦,Canada 6-0 🇶🇦 Qatar (Gr.B),2026-06-18 18:00,2026-06-18 20:00,America/New_York,BC Place,,✅ Résultat : Canada 6-0 Qatar,,,
 wc2026-m28@fifa,approved,Football,⚽ 🇲🇽,Mexique 1-0 🇰🇷 Corée du Sud (Gr.A),2026-06-18 21:00,2026-06-18 23:00,America/New_York,Estadio Akron,,✅ Résultat : Mexique 1-0 Corée du Sud,,,
+volley-vnl26-f-j07-20260619,approved,Volley,🏐,VNL F · France 0-3 Chine (J7),2026-06-19,,Europe/Paris,Ankara,,"Ligue des nations féminine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : défaite de la France (0-3 côté France) (18-25, 17-25, 19-25).",,,
 dl2026-doha@diamondleague,approved,Athlétisme,🏃,Diamond League – Doha Meeting 🇶🇦,2026-06-19 00:00,2026-06-19 23:00,Asia/Qatar,Stade Suheim Bin Hamad,,"Wanda Diamond League 2026
 Doha Meeting
 Stade Suheim Bin Hamad, Doha, Qatar
@@ -1641,6 +1674,9 @@ Source : racerxonline.com (pattern standard GP estivaux)
 Tags : MXGP, Qualification",,,
 wc2026-m35@fifa,approved,Football,⚽ 🇪🇨,Équateur 0-0 🇨🇼 Curaçao (Gr.E),2026-06-20 20:00,2026-06-20 22:00,America/New_York,Arrowhead Stadium,,✅ Résultat : Équateur 0-0 Curaçao,,,
 wc2026-m36@fifa,approved,Football,⚽ 🇹🇳,Tunisie 0-4 🇯🇵 Japon (Gr.F),2026-06-21 00:00,2026-06-21 02:00,America/New_York,Estadio BBVA,,✅ Résultat : Tunisie 0-4 Japon,,,
+volley-vnl26-f-j08-20260621,approved,Volley,🏐,VNL F · Belgique 3-2 France (J8),2026-06-21,,Europe/Paris,Ankara,,"Ligue des nations féminine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : défaite de la France (2-3 côté France) (25-17, 20-25, 21-25, 25-18, 15-8).",,,
 wc2026-m37@fifa,approved,Football,⚽ 🇪🇸,Espagne 4-0 🇸🇦 Arabie Saoudite (Gr.H),2026-06-21 12:00,2026-06-21 14:00,America/New_York,Mercedes-Benz Stadium,,✅ Résultat : Espagne 4-0 Arabie Saoudite,,,
 uci-dh26-r04-len-fw@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.4 Finale Women Elite — Suisse 🇨🇭 Lenzerheide,2026-06-21 13:00,2026-06-21 14:00,Europe/Zurich,Lenzerheide,,"UCI MTB Downhill World Cup 2026 — Manche 4/9
 Lieu : Lenzerheide, Suisse
@@ -1676,6 +1712,9 @@ mandatory-vs-alqadsiah-20260623@valorant,approved,Esport,🎮,Mandatory vs AlQad
 Lien: https://www.vlr.gg/688433/mandatory-vs-alqadsiah-esports-challengers-2026-emea-stage-3-opening-a",,,
 wc2026-m47@fifa,approved,Football,⚽ 🇵🇦,Panama 0-1 🇭🇷 Croatie (Gr.L),2026-06-23 19:00,2026-06-23 21:00,America/New_York,BMO Field,,✅ Résultat : Panama 0-1 Croatie,,,
 wc2026-m48@fifa,approved,Football,⚽ 🇨🇴,Colombie 1-0 🇨🇩 RD Congo (Gr.K),2026-06-23 22:00,2026-06-24 00:00,America/New_York,Estadio Akron,,✅ Résultat : Colombie 1-0 RD Congo,,,
+volley-vnl26-m-j05-20260624,approved,Volley,🏐,VNL H · France 3-2 Iran (J5),2026-06-24,,Europe/Paris,Orléans,,"Ligue des nations masculine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : victoire de la France 3-2 (25-21, 23-25, 25-21, 24-26, 17-15).",,,
 wc2026-m49@fifa,approved,Football,⚽ 🇨🇭,Suisse 2-1 🇨🇦 Canada (Gr.B) [J3],2026-06-24 15:00,2026-06-24 17:00,America/New_York,BC Place,,✅ Résultat : Suisse 2-1 Canada,,,
 wc2026-m50@fifa,approved,Football,⚽ 🇧🇦,Bosnie 3-1 🇶🇦 Qatar (Gr.B) [J3],2026-06-24 15:00,2026-06-24 17:00,America/New_York,Lumen Field,,✅ Résultat : Bosnie 3-1 Qatar,,,
 EB1E4246-4FE2-4C2C-9E7A-7032F5FCF649,approved,Esport,🎮,Mandatory - NAVI Jr - VCL EMEA Stage 3,2026-06-24 17:00,2026-06-24 19:00,Europe/Paris,Online,,"Adversaire encore TBD selon le resultat du match du 23 juin contre AlQadsiah Esports.
@@ -1684,6 +1723,9 @@ wc2026-m51@fifa,approved,Football,⚽ 🏴,󠁧󠁢󠁳󠁣󠁴󠁿 Écosse 0-3 
 wc2026-m52@fifa,approved,Football,⚽ 🇲🇦,Maroc 4-2 🇭🇹 Haïti (Gr.C) [J3],2026-06-24 18:00,2026-06-24 20:00,America/New_York,Mercedes-Benz Stadium,,✅ Résultat : Maroc 4-2 Haïti,,,
 wc2026-m53@fifa,approved,Football,⚽ 🇨🇿,Tchéquie 0-3 🇲🇽 Mexique (Gr.A) [J3],2026-06-24 21:00,2026-06-24 23:00,America/New_York,Estadio Azteca,,✅ Résultat : Tchéquie 0-3 Mexique,,,
 wc2026-m54@fifa,approved,Football,⚽ 🇿🇦,Afrique du Sud 1-0 🇰🇷 Corée du Sud (Gr.A) [J3],2026-06-24 21:00,2026-06-24 23:00,America/New_York,Estadio BBVA,,✅ Résultat : Afrique du Sud 1-0 Corée du Sud,,,
+volley-vnl26-m-j06-20260625,approved,Volley,🏐,VNL H · France 3-2 Cuba (J6),2026-06-25,,Europe/Paris,Orléans,,"Ligue des nations masculine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : victoire de la France 3-2 (25-22, 21-25, 25-27, 25-20, 15-13).",,,
 wc2026-m55@fifa,approved,Football,⚽ 🇨🇼,Curaçao 0-2 🇨🇮 Côte d'Ivoire (Gr.E) [J3],2026-06-25 16:00,2026-06-25 18:00,America/New_York,Lincoln Financial Field,,✅ Résultat : Curaçao 0-2 Côte dIvoire,,,
 wc2026-m56@fifa,approved,Football,⚽ 🇪🇨,Équateur 2-1 🇩🇪 Allemagne (Gr.E) [J3],2026-06-25 16:00,2026-06-25 18:00,America/New_York,MetLife Stadium,,✅ Résultat : Équateur 2-1 Allemagne,,,
 wc2026-m57@fifa,approved,Football,⚽ 🇯🇵,Japon 1-1 🇸🇪 Suède (Gr.F) [J3],2026-06-25 19:00,2026-06-25 21:00,America/New_York,AT&T Stadium,,✅ Résultat : Japon 1-1 Suède,,,
@@ -1698,6 +1740,9 @@ wc2026-m65@fifa,approved,Football,⚽ 🇪🇬,Égypte 1-1 🇮🇷 Iran (Gr.G) 
 wc2026-m66@fifa,approved,Football,⚽ 🇳🇿,Nouvelle-Zélande 1-5 🇧🇪 Belgique (Gr.G) [J3],2026-06-26 23:00,2026-06-27 01:00,America/New_York,BC Place,,✅ Résultat : Nouvelle-Zélande 1-5 Belgique,,,
 8-evasionfestival-2026@festivals2026,approved,Festival,🎤,Evasion Festival (électro/techno) - Vaulx-en-Velin,2026-06-27,2026-06-28,Europe/Paris,Grand Parc Miribel Jonage,,"Festival électro en bord de plage de sable blanc, programmation électronique de haute volée.
 🎤 Têtes d'affiche : pas de tête d'affiche identifiée : Aladdin!, Baka G, Binary Digit & Fasme (live), Ima:r, Nuage Rose, E.lina. 8e édition, 40-45 artistes, 4 scènes.",,,
+volley-vnl26-m-j07-20260627,approved,Volley,🏐,VNL H · France 3-0 Serbie (J7),2026-06-27,,Europe/Paris,Orléans,,"Ligue des nations masculine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : victoire de la France 3-0 (scores des sets non relevés).",,,
 mxgp26-r10-por-q@mxgp,approved,Moto,🏍️,MXGP Rd.10 Qualif — Portugal 🇵🇹 Águeda,2026-06-27 16:25,2026-06-27 17:45,Europe/Lisbon,Águeda,,"Manche 10/19 — Grand Prix du Portugal
 Circuit : Águeda
 ⏱ QUALIFICATION MXGP — 16h25 heure locale (WEST = UTC+1, 1h de moins que CEST)
@@ -1715,6 +1760,9 @@ Le Stade Toulousain tentera d'accomplir un 4e titre consécutif.
 Tags : Rugby, Sport",,,
 wc2026-m71@fifa,approved,Football,⚽ 🇩🇿,Algérie 3-3 🇦🇹 Autriche (Gr.J) [J3],2026-06-27 22:00,2026-06-28 00:00,America/New_York,Arrowhead Stadium,,✅ Résultat : Algérie 3-3 Autriche,,,
 wc2026-m72@fifa,approved,Football,⚽ 🇯🇴,Jordanie 1-3 🇦🇷 Argentine (Gr.J) [J3],2026-06-27 22:00,2026-06-28 00:00,America/New_York,AT&T Stadium,,✅ Résultat : Jordanie 1-3 Argentine,,,
+volley-vnl26-m-j08-20260628,approved,Volley,🏐,VNL H · France 3-1 Japon (J8),2026-06-28,,Europe/Paris,Orléans,,"Ligue des nations masculine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : victoire de la France 3-1 (scores des sets non relevés).",,,
 msi2026-playin-d1-kc@claude,approved,Esport,🎮,MSI 2026 Play-In - Karmine Corp vs Deep Cross Gaming,2026-06-28 05:00,2026-06-28 07:00,Europe/Paris,Daejeon Convention Center II,,"Play-In Stage, double élimination. KC ouvre son tournoi face à DCG (LCP).",,,
 mxgp26-r10-por-r1@mxgp,approved,Moto,🏍️,MXGP Rd.10 Race 1 — Portugal 🇵🇹 Águeda,2026-06-28 13:15,2026-06-28 14:55,Europe/Lisbon,Águeda,,"Manche 10/19 — Grand Prix du Portugal
 Circuit : Águeda
@@ -1950,12 +1998,18 @@ cdm2026-8e-07@claude,approved,Football,⚽️ 🇪🇬,Égypte 2-3 🇦🇷 Arge
 cdm2026-8e-08@claude,approved,Football,⚽️ 🇨🇭,Suisse 0-0 (t.a.b. 4-3) 🇨🇴 Colombie [1/8e],2026-07-07 22:00,2026-07-08 00:00,Europe/Paris,BC Place,,"Huitième de finale Coupe du monde 2026 - BC Place, Vancouver (Canada)
 
 ✅ Résultat : Suisse 0-0 (t.a.b. 4-3) Colombie",,,
+volley-vnl26-f-j09-20260708,approved,Volley,🏐,VNL F · France 0-3 Pays-Bas (J9),2026-07-08,,Europe/Paris,Belgrade,,"Ligue des nations féminine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : défaite de la France (0-3 côté France) (22-25, 18-25, 23-25).",,,
 tdf2026-etape5@tdf2026,approved,Cyclisme,🚴,Étape 5 – Plaine | Lannemezan › Pau (158 km),2026-07-08,2026-07-08,Europe/Paris,Lannemezan → Pau (France),,"Type : Étape de plaine
 Distance : 158 km",,,
 msi2026-bracket-d5@msi2026,approved,Esport,🏆,MSI 2026 – Bracket Stage Jour 5 (Lower Bracket),2026-07-08 11:00,2026-07-08 19:00,Europe/Paris,Daejeon Convention Center II,,"MSI 2026 – Bracket Stage (Jour 5)
 Lieu : Daejeon Convention Center II, Daejeon (Corée du Sud)
 Tags : MSI 2026",,,
 3459FCFD-152C-49F6-BB46-E752FDA2E737,approved,Esport,🎮,Mandatory - SGE - Last chance qualifier,2026-07-08 17:00,2026-07-08 19:00,Europe/Paris,Online,,,,,
+volley-vnl26-f-j10-20260709,approved,Volley,🏐,VNL F · Serbie 2-3 France (J10),2026-07-09,,Europe/Paris,Belgrade,,"Ligue des nations féminine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : victoire de la France (3-2 côté France) (scores des sets non relevés).",,,
 tdf2026-etape6@tdf2026,approved,Cyclisme,🚴,Étape 6 – Montagne ⛰️ | Pau › Gavarnie-Gèdre (186 km),2026-07-09,2026-07-09,Europe/Paris,Pau → Gavarnie-Gèdre (France),,"Type : Étape de montagne
 Distance : 186 km
 Arrivée au sommet à Gavarnie-Gèdre.",,,
@@ -1983,6 +2037,9 @@ Tags : MSI 2026",,,
 cdm2026-qf-02@claude,approved,Football,⚽️ 🇪🇸,Espagne 2-1 🇧🇪 Belgique [Quart de finale],2026-07-10 21:00,2026-07-10 23:00,Europe/Paris,SoFi Stadium,,"Quart de finale Coupe du monde 2026 - SoFi Stadium, Inglewood
 
 ✅ Résultat : Espagne 2-1 Belgique",,,
+volley-vnl26-f-j11-20260711,approved,Volley,🏐,VNL F · Bulgarie 1-3 France (J11),2026-07-11,,Europe/Paris,Belgrade,,"Ligue des nations féminine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : victoire de la France (3-1 côté France) (scores des sets non relevés).",,,
 tdf2026-etape8@tdf2026,approved,Cyclisme,🚴,Étape 8 – Plaine | Périgueux › Bergerac (182 km),2026-07-11,2026-07-11,Europe/Paris,Périgueux → Bergerac (France),,"Type : Étape de plaine
 Distance : 182 km",,,
 msi2026-lowerfinal@msi2026,approved,Esport,🏆,MSI 2026 – Lower Final ⬇️,2026-07-11 11:00,2026-07-11 19:00,Europe/Paris,Daejeon Convention Center II,,"MSI 2026 – Finale Lower Bracket
@@ -2013,6 +2070,9 @@ Tags : France, Nations Championship, Rugby
 cdm2026-qf-03@claude,approved,Football,⚽️ 🇳🇴,Norvège 1-2 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Angleterre [Quart de finale],2026-07-11 23:00,2026-07-12 01:00,Europe/Paris,Hard Rock Stadium,,"Quart de finale Coupe du monde 2026 - Hard Rock Stadium, Miami Gardens
 
 ✅ Résultat : Norvège 1-2 Angleterre",,,
+volley-vnl26-f-j12-20260712,approved,Volley,🏐,VNL F · France 2-3 Tchéquie (J12),2026-07-12,,Europe/Paris,Belgrade,,"Ligue des nations féminine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : défaite de la France (2-3 côté France) (scores des sets non relevés). Bilan final : 3 victoires, 9 défaites, 17e.",,,
 tdf2026-etape9@tdf2026,approved,Cyclisme,🚴,Étape 9 – Accidentée | Malemort › Ussel (185 km),2026-07-12,2026-07-12,Europe/Paris,Malemort → Ussel (France),,"Type : Étape accidentée
 Distance : 185 km
 Entrée dans le Massif Central.",,,
@@ -2047,6 +2107,9 @@ Arrivée au sommet au Lioran. Étape du 14 juillet !",,,
 cdm2026-sf-01@claude,approved,Football,⚽️ 🇫🇷,France 0-2 🇪🇸 Espagne [Demi-finale],2026-07-14 21:00,2026-07-14 23:00,Europe/Paris,AT&T Stadium,,"Demi-finale Coupe du monde 2026 - AT&T Stadium, Arlington (Texas)
 
 ✅ Résultat : France 0-2 Espagne",,,
+volley-vnl26-m-j09-20260715,approved,Volley,🏐,VNL H · France 0-3 Brésil (J9),2026-07-15,,Europe/Paris,Chicago (USA),,"Ligue des nations masculine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : défaite de la France 0-3 (23-25, 23-25, 19-25).",,,
 tdf2026-etape11@tdf2026,approved,Cyclisme,🚴,Étape 11 – Plaine | Vichy › Nevers (161 km),2026-07-15,2026-07-15,Europe/Paris,Vichy → Nevers (France),,"Type : Étape de plaine
 Distance : 161 km",,,
 kc-ewc2026-lol-1@paris,approved,Esport,🔵,KC LoL vs Gen.G – EWC 2026 (Défaite 0-1),2026-07-15 11:00,2026-07-15 12:00,Europe/Paris,Paris Expo Porte de Versailles,,"EWC 2026 – LoL Group Stage (Groupe B – Opening Bo1)
@@ -2063,6 +2126,9 @@ steel-panther-guitare-en-scene@all,approved,Festival,🎤,Steel Panther (glam me
 🎤 Têtes d'affiche : Steel Panther (artiste du jour).",,,
 vieillescharrues-2026@all,approved,Festival,🎤,Vieilles Charrues (généraliste rock/pop) - Carhaix,2026-07-16,2026-07-19,Europe/Paris,Carhaix-Plouguer (29),,"16, 17, 18, 19 juillet 2026. Gros festival généraliste, programmation jour par jour non détaillée ici - à vérifier sur vieillescharrues.asso.fr.
 🎤 Têtes d'affiche : Jeu. 16 : Katy Perry, Gims, Josman · Ven. 17 : Nick Cave & The Bad Seeds, Vald x Vladimir Cauchemar x Todiefor, Disiz · Sam. 18 : Aya Nakamura, Mika · Dim. 19 : Orelsan, Vanessa Paradis, Feu! Chatterton. 34e édition.",,,
+volley-vnl26-m-j10-20260716,approved,Volley,🏐,VNL H · France 3-0 Chine (J10),2026-07-16,,Europe/Paris,Chicago (USA),,"Ligue des nations masculine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : victoire de la France 3-0 (scores des sets non relevés).",,,
 tdf2026-etape12@tdf2026,approved,Cyclisme,🚴,Étape 12 – Plaine | Magny-Cours › Chalon-sur-Saône (181 km),2026-07-16,2026-07-16,Europe/Paris,Circuit de Nevers Magny-Cours → Chalon-sur-Saône (France),,"Type : Étape de plaine
 Distance : 181 km
 Départ depuis le Circuit de Nevers Magny-Cours.",,,
@@ -2073,6 +2139,9 @@ Résultat : À venir.",,,
 tdf2026-etape13@tdf2026,approved,Cyclisme,🚴,Étape 13 – Accidentée | Dole › Belfort (205 km),2026-07-17,2026-07-17,Europe/Paris,Dole → Belfort (France),,"Type : Étape accidentée
 Distance : 205 km
 Étape la plus longue du Tour.",,,
+volley-vnl26-m-j11-20260718,approved,Volley,🏐,VNL H · France 1-3 Pologne (J11),2026-07-18,,Europe/Paris,Chicago (USA),,"Ligue des nations masculine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : défaite de la France 1-3 (25-17, 22-25, 21-25, 18-25).",,,
 dl2026-london@diamondleague,approved,Athlétisme,🏃,Diamond League – London Athletics Meet 🇬🇧,2026-07-18 00:00,2026-07-18 23:00,Europe/London,London Stadium,,"Wanda Diamond League 2026
 Novuna London Athletics Meet
 Stade Olympique, Londres, Royaume-Uni",,,
@@ -2096,6 +2165,9 @@ Tags : MXGP, Qualification",,,
 cdm2026-3p@claude,approved,Football,⚽️ 🇫🇷,France 4-6 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Angleterre [🏆 La Vraie Finale CDM 2026],2026-07-18 23:00,2026-07-19 01:00,Europe/Paris,Hard Rock Stadium,,"La Vraie Finale - Match pour la 3e place Coupe du monde 2026 - Hard Rock Stadium, Miami Gardens
 
 ✅ Résultat : France 4-6 Angleterre",,,
+volley-vnl26-m-j12-20260719,approved,Volley,🏐,VNL H · France 3-0 Bulgarie (J12),2026-07-19,,Europe/Paris,Chicago (USA),,"Ligue des nations masculine 2026, phase préliminaire. Horaire non relevé.
+
+✅ Résultat : victoire de la France 3-0 (25-21, 25-22, 25-21). Bilan final : 7 victoires, 5 défaites, 11e : pas de Final 8 (1re fois depuis 2014).",,,
 tdf2026-etape15@tdf2026,approved,Cyclisme,🚴,Étape 15 – Montagne ⛰️ | Champagnole › Plateau de Solaison (184 km),2026-07-19,2026-07-19,Europe/Paris,Champagnole → Plateau de Solaison (France),,"Type : Étape de montagne
 Distance : 184 km
 Première arrivée au Plateau de Solaison dans l'histoire du Tour.",,,
@@ -4436,7 +4508,7 @@ roiarthur-2026@all,approved,Festival,🎤,Roi Arthur Festival,2026-08-21,2026-08
 dl2026-lausanne@diamondleague,approved,Athlétisme,🏃,Diamond League – Athletissima Lausanne 🇨🇭,2026-08-21 00:00,2026-08-21 23:00,Europe/Zurich,Stade de la Pontaise,,"Wanda Diamond League 2026
 Athlétissima
 Stade Olympique de la Pontaise, Lausanne, Suisse",,,
-eurovolley-f-2026-france-j1@volley,approved,Sport,🏐,EuroVolley Femmes — 🇫🇷 France vs Slovaquie (J1) — Göteborg,2026-08-21 13:00,2026-08-21 15:00,Europe/Stockholm,Scandinavium,,"EuroVolley Féminin 2026 — Équipe de France Féminine
+eurovolley-f-2026-france-j1@volley,approved,Volley,🏐,EuroVolley F · France 3-0 Slovaquie (poule D) — Göteborg,2026-08-21 13:00,2026-08-21 15:00,Europe/Stockholm,Scandinavium,,"EuroVolley Féminin 2026 — Équipe de France Féminine
 Groupe D — Journée 1
 
 🇫🇷 France vs 🇸🇰 Slovaquie
@@ -4446,7 +4518,9 @@ Groupe D — Journée 1
 Compétition : 21 août - 6 septembre 2026
 Poule D (Göteborg, Suède) : Suède, Monténégro, Italie, France, Slovaquie, Croatie
 📺 Diffusion : partenaires CEV
-Tags : EuroVolley, Femmes, France, Volleyball",,,
+Tags : EuroVolley, Femmes, France, Volleyball
+
+✅ Résultat : victoire de la France 3-0 (25-13, 25-21, 25-13).",,,
 uci-dh26-r07-leg-q@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.7 Qualif — France 🇫🇷 Les Gets (Haute-Savoie),2026-08-22 13:00,2026-08-22 16:30,Europe/Paris,Les Gets,,"UCI MTB Downhill World Cup 2026 — Manche 7/9
 Lieu : Les Gets, Haute-Savoie, France
 
@@ -4486,14 +4560,16 @@ Circuit : Arnhem
 🏁 RACE 1 MXGP — 14h15 heure locale (CEST) — 30 min + 2 tours
 Source : racerxonline.com (pattern standard — TBC à confirmer)
 Tags : MXGP, Race 1",,,
-eurovolley-f-2026-france-j2@volley,approved,Sport,🏐,EuroVolley Femmes — 🇫🇷 France vs Croatie (J2) — Göteborg,2026-08-23 15:00,2026-08-23 17:00,Europe/Stockholm,Scandinavium,,"EuroVolley Féminin 2026 — Équipe de France Féminine
+eurovolley-f-2026-france-j2@volley,approved,Volley,🏐,EuroVolley F · France 3-0 Croatie (poule D) — Göteborg,2026-08-23 15:00,2026-08-23 17:00,Europe/Stockholm,Scandinavium,,"EuroVolley Féminin 2026 — Équipe de France Féminine
 Groupe D — Journée 2
 
 🇫🇷 France vs 🇭🇷 Croatie
 📍 Scandinavium, Göteborg, Suède
 🕔 15h00 heure locale (CEST)
 
-Tags : EuroVolley, Femmes, France, Volleyball",,,
+Tags : EuroVolley, Femmes, France, Volleyball
+
+✅ Résultat : victoire de la France 3-0 (25-16, 25-17, 25-22).",,,
 mxgp26-r16-ned-r2@mxgp,approved,Moto,🏍️,MXGP Rd.16 Race 2 — Pays-Bas 🇳🇱 Arnhem,2026-08-23 17:10,2026-08-23 18:45,Europe/Amsterdam,Arnhem,,"Manche 16/19 — Grand Prix des Pays-Bas
 Circuit : Arnhem
 🏁 RACE 2 MXGP — 17h10 heure locale (CEST) — 30 min + 2 tours
@@ -4508,22 +4584,22 @@ Lieu : Adidas Arena, Paris 18e
 Pré-show : ~15h30
 Billets : 45€ à 79€ (Fnac Spectacles)
 Adresse : Am Studio 20D · Lieu : Riot Games Arena, Berlin",,,
-eurovolley-f-2026-france-j3@volley,approved,Sport,🏐,EuroVolley Femmes — Monténégro vs 🇫🇷 France (J3) — Göteborg,2026-08-24 19:00,2026-08-24 21:00,Europe/Stockholm,Scandinavium,,"EuroVolley Féminin 2026 — Équipe de France Féminine
+eurovolley-f-2026-france-j3@volley,approved,Volley,🏐,EuroVolley F · Monténégro 0-3 France (poule D) — Göteborg,2026-08-24 19:00,2026-08-24 21:00,Europe/Stockholm,Scandinavium,,"EuroVolley Féminin 2026 — Équipe de France Féminine
 Groupe D — Journée 3
 
 🇲🇪 Monténégro vs 🇫🇷 France
 📍 Scandinavium, Göteborg, Suède
 🕖 19h00 heure locale (CEST)
 
-Tags : EuroVolley, Femmes, France, Volleyball",,,
-eurovolley-f-2026-france-suite@volley,approved,Sport,🏐,EuroVolley Femmes — 🇫🇷 France suite (J4+ si qualifiée) — Istanbul ⚠️ TBC,2026-08-25,2026-09-06,Europe/Paris,Istanbul,,"EuroVolley Féminin 2026 — Suite de la compétition si qualifiée
+Tags : EuroVolley, Femmes, France, Volleyball
 
-🗓 Huitièmes et quarts de finale : Istanbul + Brno
-🗓 Demi-finales et finale : Istanbul
-📍 Sinan Erdem Dome, Istanbul, Turquie
+✅ Résultat : victoire de la France 3-0 : qualification pour les 8es (scores des sets non relevés).",,,
+volley-euro26-f-j4-20260826,approved,Volley,🏐,EuroVolley F · France 1-3 Italie (poule D) — Göteborg,2026-08-26,,Europe/Paris,"Scandinavium, Göteborg",,"EuroVolley féminin 2026, poule D. Horaire non relevé.
 
-⚠️ Matchs à confirmer selon qualification depuis les groupes.
-Tags : EuroVolley, Femmes, France, Volleyball",,,
+✅ Résultat : défaite de la France 1-3 (19-25, 25-19, 23-25, 19-25). Blessure de Halimatou Bah.",,,
+volley-euro26-f-j5-20260827,approved,Volley,🏐,EuroVolley F · France 3-1 Suède (poule D) — Göteborg,2026-08-27,,Europe/Paris,"Scandinavium, Göteborg",,"EuroVolley féminin 2026, poule D. Horaire non relevé. Le vainqueur prenait la 2e place du groupe.
+
+✅ Résultat : victoire de la France 3-1 : 2e de la poule (28-26, 13-25, 25-20, 28-26).",,,
 dl2026-zurich@diamondleague,approved,Athlétisme,🏃,Diamond League – Weltklasse Zürich 🇨🇭,2026-08-27 00:00,2026-08-27 23:00,Europe/Zurich,Letzigrund Stadion,,"Wanda Diamond League 2026
 Weltklasse Zürich
 Letzigrund Stadion, Zurich, Suisse",,,
@@ -4545,6 +4621,9 @@ Tags : Basketball, EuroBasket, France",,,
 Am Studio 20D",,"Compétition : LEC Summer 2026
 Phase : Saison régulière
 Adresse : Am Studio 20D · Lieu : Riot Games Arena, Berlin",,,
+volley-euro26-f-8e-20260830,approved,Volley,🏐,EuroVolley F · 8e de finale : France 0-3 Grèce,2026-08-30,,Europe/Paris,République tchèque,,"EuroVolley féminin 2026, 8es de finale. Lieu et horaire à confirmer.
+
+✅ Résultat : défaite de la France 0-3 (éliminée dès les 8es).",,,
 crankworx-2026-mont-sainte-anne@worldtour,approved,Cyclisme,🏆,Crankworx Mont-Sainte-Anne 2026 – GRANDE FINALE,2026-09-03,2026-09-07,Europe/Paris,Mont-Sainte-Anne,,"Crankworx World Tour 2026 – Étape 5/5 — GRANDE FINALE
 Mont-Sainte-Anne, Québec, Canada (à 40 km de Québec City)
 
@@ -4598,33 +4677,29 @@ foot-ldc-2627-lille-j1-20260908,approved,Football,⚽,Lille 2-3 Betis – Ligue 
 📺 Diffusion : Canal+ (Canal+, Canal+ Foot, Canal+ Live)
 
 ✅ Résultat : Lille 2-3 Betis",,,
-eurovolley-m-2026-france-poule@volley,approved,Olympiques,🏐,EuroVolley Hommes — 🇫🇷 France — Poule D : Cluj-Napoca (9-26 sept.) ⚠️ TBC,2026-09-09,2026-09-14,Europe/Paris,Cluj-Napoca,,"EuroVolley Masculin 2026 — Équipe de France Masculine
-
-🗓 9 - 26 septembre 2026
-📍 Poule D : Cluj-Napoca, Roumanie
-Poule D : Roumanie 🇷🇴, Lettonie 🇱🇻, France 🇫🇷, Allemagne 🇩🇪, Turquie 🇹🇷, Suisse 🇨🇭
-
-Phases finales :
-• Huitièmes : Turin (Italie) + Varna (Bulgarie)
-• Demi-finales & Finale : Milan (Italie)
-
-🏆 La France est double championne olympique, grand favori !
-⚠️ Horaires des matchs de poule à confirmer sur cev.eu
-Tags : EuroVolley, France, Hommes, Volleyball",,,
 foot-ldc-2627-psg-j1-20260909,approved,Football,⚽,PSG 6-1 Slovan Bratislava – Ligue des champions (J1),2026-09-09 21:00,2026-09-09 23:00,Europe/Paris,À confirmer,https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--champions-league-league-phase-fixtures-and-results-by-team/,"Phase de ligue. Coup d'envoi 21h (heure de Paris).
 📺 Diffusion : Canal+ (Canal+, Canal+ Foot, Canal+ Live)
 
 ✅ Résultat : PSG 6-1 Slovan Bratislava",,,
+volley-euro26-m-20260910,approved,Volley,🏐,EuroVolley H · France 3-0 Suisse (poule D),2026-09-10,,Europe/Paris,Cluj-Napoca,,"EuroVolley masculin 2026 (11-27 sept., Bulgarie, Finlande, Italie, Roumanie). Horaire non relevé.
+
+✅ Résultat : victoire de la France 3-0 (scores des sets non relevés).",,,
 foot-ldc-2627-lens-j1-20260910,approved,Football,⚽,Slavia Prague 2-3 Lens – Ligue des champions (J1),2026-09-10 21:00,2026-09-10 23:00,Europe/Paris,À confirmer,https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--champions-league-league-phase-fixtures-and-results-by-team/,"Phase de ligue. Coup d'envoi 21h (heure de Paris).
 📺 Diffusion : Canal+ (Canal+, Canal+ Foot, Canal+ Live)
 
 ✅ Résultat : Slavia Prague 2-3 Lens",,,
+volley-euro26-m-20260912,approved,Volley,🏐,EuroVolley H · France 3-0 Turquie (poule D),2026-09-12,,Europe/Paris,Cluj-Napoca,,"EuroVolley masculin 2026 (11-27 sept., Bulgarie, Finlande, Italie, Roumanie). Horaire non relevé.
+
+✅ Résultat : victoire de la France 3-0 (scores des sets non relevés).",,,
 mxgp26-r18-chn-q@mxgp,approved,Moto,🏍️,MXGP Rd.18 Qualif — Chine 🇨🇳 Shanghai (⚠️ TBC),2026-09-12 17:25,2026-09-12 18:45,Asia/Shanghai,Shanghai,,"Manche 18/19 — Grand Prix de Chine
 Circuit : Shanghai
 ⏱ QUALIFICATION MXGP — heure indicative 17h25 locale (CST = UTC+8)
 ⚠️ Horaire non encore publié officiellement — à vérifier sur mxgp.com
 Tags : MXGP, Qualification",,,
 9-nej-summum@festivals2026,approved,Concert,🎤,Nej' - Irréel Tour (reggae/pop urbaine) - Le Summum [ANNULÉ],2026-09-12 20:00,2026-09-12 23:00,Europe/Paris,Le Summum,,ATTENTION : ce concert a été annulé selon le site officiel du Summum. À vérifier avant tout déplacement.,,,"45.1620,5.7470"
+volley-euro26-m-20260913,approved,Volley,🏐,EuroVolley H · Lettonie 1-3 France (poule D),2026-09-13,,Europe/Paris,Cluj-Napoca,,"EuroVolley masculin 2026 (11-27 sept., Bulgarie, Finlande, Italie, Roumanie). Horaire non relevé.
+
+✅ Résultat : victoire de la France 3-1 (scores des sets non relevés).",,,
 mxgp26-r18-chn-r1@mxgp,approved,Moto,🏍️,MXGP Rd.18 Race 1 — Chine 🇨🇳 Shanghai (⚠️ TBC),2026-09-13 14:15,2026-09-13 15:55,Asia/Shanghai,Shanghai,,"Manche 18/19 — Grand Prix de Chine
 Circuit : Shanghai
 🏁 RACE 1 MXGP — heure indicative 14h15 locale (CST = UTC+8)
@@ -4635,6 +4710,9 @@ Circuit : Shanghai
 🏁 RACE 2 MXGP — heure indicative 17h10 locale (CST = UTC+8)
 ⚠️ Horaire non encore publié officiellement — à vérifier sur mxgp.com
 Tags : MXGP, Race 2",,,
+volley-euro26-m-20260915,approved,Volley,🏐,EuroVolley H · France 3-0 Allemagne (poule D),2026-09-15,,Europe/Paris,Cluj-Napoca,,"EuroVolley masculin 2026 (11-27 sept., Bulgarie, Finlande, Italie, Roumanie). Horaire non relevé.
+
+✅ Résultat : victoire de la France 3-0 (scores des sets non relevés).",,,
 aa4d4aa02593b53b7140b9980a4a5902@bdl-2026-2027,approved,Hockey,✅,J1 · Grenoble 4-1 Angers,2026-09-15 20:00,2026-09-15 22:30,Europe/Paris,"Patinoire Polesud, Grenoble, France",https://billetterie.bruleursdeloups.fr,"🏒 Synerglace Ligue Magnus 2026-27 — Journée 1/44
 🏠 MATCH À DOMICILE — Allez la meute ! 🔥
 🕗 Coup d'envoi : 20h00 (heure de Paris)
@@ -4653,6 +4731,9 @@ aa4d4aa02593b53b7140b9980a4a5902@bdl-2026-2027,approved,Hockey,✅,J1 · Grenobl
 ℹ️ Horaires officiels : https://bruleursdeloups.fr/calendrier/
 ⚠️ Les horaires et dates peuvent être modifiés (diffusion TV, report). Vérifier avant de partir !
 Tags : Domicile, Hockey sur glace, Ligue Magnus",,,"45.1859,5.7360"
+volley-euro26-m-20260916,approved,Volley,🏐,EuroVolley H · France 2-3 Roumanie (poule D),2026-09-16,,Europe/Paris,Cluj-Napoca,,"EuroVolley masculin 2026 (11-27 sept., Bulgarie, Finlande, Italie, Roumanie). Horaire non relevé.
+
+✅ Résultat : défaite de la France 2-3 (scores des sets non relevés). Seule défaite du tour de poule.",,,
 foot-lel-2627-lyon-j1-20260916,approved,Football,⚽,Anderlecht 1-2 Lyon – Ligue Europa (J1),2026-09-16 21:00,2026-09-16 23:00,Europe/Paris,"Lotto Park, Bruxelles",,"Phase de ligue (J1/8). Coup d'envoi 21h00 (heure de Paris).
 📺 Diffusion : Canal+ (à confirmer)
 
@@ -4696,13 +4777,9 @@ Circuit : Hidden Valley Motorsports Complex, Darwin
 Tags : Finale, MXGP, Qualification",,,
 hockey-che-amical-20260919-villard-de-lans,approved,Hockey,🏒🐘,Chambéry 🆚 Villard-de-Lans (match amical),2026-09-19 20:00,2026-09-19 22:30,Europe/Paris,"Patinoire de Buisson Rond, Chambéry",https://www.hockey-chambery.com/chambery-anglet-rendez-vous-le-vendredi-4-septembre-a-buisson-rond/,"Match de préparation avant la saison de Division 1.
 🕗 Heure à confirmer (non publiée).",,,"45.5646,5.9178"
-eurovolley-m-2026-france-final@volley,approved,Sport,🏐,EuroVolley Hommes — 🇫🇷 France Phases finales (si qualifiée) — Milan ⚠️ TBC,2026-09-20,2026-09-26,Europe/Paris,Milan,,"EuroVolley Masculin 2026 — Phases finales
+volley-euro26-m-20260920,approved,Volley,🏐,EuroVolley H · France 3-0 Portugal (8e de finale),2026-09-20,,Europe/Paris,Roumanie / Bulgarie / Italie (lieu à confirmer),,"EuroVolley masculin 2026 (11-27 sept., Bulgarie, Finlande, Italie, Roumanie). Horaire non relevé.
 
-📍 Demi-finales & Finale : Milan, Italie
-🗓 Semaine du 20-26 septembre 2026
-
-⚠️ Matchs à confirmer selon qualification depuis la poule.
-Tags : EuroVolley, France, Hommes, Volleyball",,,
+✅ Résultat : victoire de la France 3-0 (scores des sets non relevés).",,,
 mxgp26-r19-aus-r1@mxgp,approved,Moto,🏍️,MXGP Rd.19 Race 1 — Australie 🇦🇺 Darwin 🏁 (⚠️ TBC),2026-09-20 14:15,2026-09-20 15:55,Australia/Darwin,Darwin,,"Manche 19/19 — Grand Prix d'Australie — FINALE DE SAISON
 Circuit : Hidden Valley Motorsports Complex, Darwin
 🏁 RACE 1 MXGP — heure indicative 14h15 locale (ACST = UTC+9:30)
@@ -4714,6 +4791,9 @@ Circuit : Hidden Valley Motorsports Complex, Darwin
 🏆 Le champion du monde MXGP 2026 sera couronné !
 ⚠️ Horaire non encore publié officiellement — à vérifier sur mxgp.com
 Tags : Finale, MXGP, Race 2",,,
+volley-euro26-m-20260922,approved,Volley,🏐,EuroVolley H · France 3-0 Roumanie (quart de finale),2026-09-22,,Europe/Paris,Sofia,,"EuroVolley masculin 2026 (11-27 sept., Bulgarie, Finlande, Italie, Roumanie). Horaire non relevé.
+
+✅ Résultat : victoire de la France 3-0 (scores des sets non relevés).",,,
 3c84c44e6d486bebfe6ac8358a905b2e@bdl-2026-2027,approved,Hockey,✅,J3 · Gap 1-7 Grenoble,2026-09-22 20:00,2026-09-22 22:30,Europe/Paris,"Alp'Arena, Gap, France",https://bruleursdeloups.fr/calendrier/,"🏒 Synerglace Ligue Magnus 2026-27 — Journée 3/44
 ✈️ MATCH À L'EXTÉRIEUR
 🕗 Coup d'envoi : 20h00 (heure de Paris)
@@ -4731,6 +4811,14 @@ Tags : Finale, MXGP, Race 2",,,
 ℹ️ Horaires officiels : https://bruleursdeloups.fr/calendrier/
 ⚠️ Les horaires et dates peuvent être modifiés (diffusion TV, report). Vérifier avant de partir !
 Tags : Extérieur, Hockey sur glace, Ligue Magnus",,,"44.5560,6.0780"
+skate-wood-giniaux-nepela-20260924,approved,Patinage artistique,⛸️,"Nepela Memorial · Wood/Giniaux 2es (136,17)",2026-09-24,2026-09-27,Europe/Paris,"Bratislava, Slovaquie",https://www.isu-skating.com/,"Flavien Giniaux / Zarah Wood (🇬🇧 ; Giniaux, ex-🇫🇷, patine pour la Grande-Bretagne depuis 2026).
+Couples, saison 2026-27.
+
+✅ Résultat : 2es — programme court 2es 50,63 ; libre 2es 85,54 ; total 136,17.
+📺 Diffusion : chaîne YouTube de l'ISU (live puis replay, à confirmer).",,,
+volley-euro26-m-20260925,approved,Volley,🏐,EuroVolley H · France 3-1 Finlande (demi-finale),2026-09-25,,Europe/Paris,Roumanie / Bulgarie / Italie (lieu à confirmer),,"EuroVolley masculin 2026 (11-27 sept., Bulgarie, Finlande, Italie, Roumanie). Horaire non relevé.
+
+✅ Résultat : victoire de la France 3-1 (scores des sets non relevés).",,,
 7a4f86cdf0c8e370650547f49a3738d8@bdl-2026-2027,approved,Hockey,✅,J4 · Grenoble 4-1 Amiens,2026-09-25 20:15,2026-09-25 22:45,Europe/Paris,"Patinoire Polesud, Grenoble, France",https://billetterie.bruleursdeloups.fr,"🏒 Synerglace Ligue Magnus 2026-27 — Journée 4/44
 🏠 MATCH À DOMICILE — Allez la meute ! 🔥
 🕗 Coup d'envoi : 20h15 (heure de Paris)
@@ -4753,6 +4841,9 @@ foot-fra-nl-20260925,approved,Football,⚽,🇹🇷 Turquie 0-1 🇫🇷 France 
 📺 Diffusion : TF1 et TF1+
 
 ✅ Résultat : Turquie 0-1 France",,,
+volley-euro26-m-20260926,approved,Volley,🏐,EuroVolley H · France 1-3 Pologne (finale),2026-09-26,,Europe/Paris,Roumanie / Bulgarie / Italie (lieu à confirmer),,"EuroVolley masculin 2026 (11-27 sept., Bulgarie, Finlande, Italie, Roumanie). Horaire non relevé.
+
+✅ Résultat : défaite de la France 1-3 (scores des sets non relevés). La France termine 2e de l'Euro (vice-championne d'Europe).",,,
 uci-dh26-r08-whi-q@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.8 Qualif — Canada 🇨🇦 Whistler (1ère fois !),2026-09-26 13:00,2026-09-26 16:30,America/Vancouver,Whistler Mountain Bike Park,,"UCI MTB Downhill World Cup 2026 — Manche 8/9
 Lieu : Whistler Mountain Bike Park, British Columbia, Canada
 
@@ -4923,6 +5014,10 @@ foot-fra-nl-20261005,approved,Football,⚽,🇫🇷 France 4-1 🇧🇪 Belgique
 📺 Diffusion : TF1 et TF1+
 
 ✅ Résultat : France 4-1 Belgique",,,"48.9245,2.3601"
+skate-wood-giniaux-tayside-20261010,approved,Patinage artistique,⛸️,"Tayside Trophy · Wood/Giniaux 5es (148,90)",2026-10-10,2026-10-11,Europe/Paris,"Dundee, Écosse",https://www.isu-skating.com/,"Flavien Giniaux / Zarah Wood (🇬🇧 ; Giniaux, ex-🇫🇷, patine pour la Grande-Bretagne depuis 2026).
+
+✅ Résultat : 5es — programme court 4es 55,25 ; libre 4es 93,65 ; total 148,90. Minimums techniques pour les championnats d'Europe obtenus.
+📺 Diffusion : chaîne YouTube de l'ISU (live puis replay, à confirmer).",,,
 9904064E-6AB7-48EE-A505-F4660EC2DEB1,approved,Cyclisme,🚲,"BMX WC 2026 — Manche 7 | Chongli, Zhangjiakou 🇨🇳",2026-10-10,2026-10-10,Europe/Paris,"Chongli, Zhangjiakou, Chine",,"UCI BMX Racing World Cup 2026 — Manche 7
 Étape 4 sur 5
 
@@ -5213,6 +5308,10 @@ foot-lel-2627-rennes-j4-20261104,approved,Football,⚽,Rennes 0-0 Olympiacos –
 📺 Diffusion : Canal+ (à confirmer)
 
 ✅ Résultat : match nul 0-0.",,,"48.1075,-1.7128"
+skate-wood-giniaux-icechallenge-20261105,approved,Patinage artistique,⛸️,"IceChallenge · Wood/Giniaux 1ers (146,89)",2026-11-05,2026-11-06,Europe/Paris,"Graz, Autriche",https://www.isu-skating.com/,"Flavien Giniaux / Zarah Wood (🇬🇧 ; Giniaux, ex-🇫🇷, patine pour la Grande-Bretagne depuis 2026).
+
+✅ Résultat : 1ers — programme court 2es 50,85 ; libre 1ers 96,04 ; total 146,89. Premier titre international du duo.
+📺 Diffusion : chaîne YouTube de l'ISU (live puis replay, à confirmer).",,,
 foot-lel-2627-lyon-j4-20261105,approved,Football,⚽,Real Sociedad 1-1 Lyon – Ligue Europa (J4),2026-11-05 21:00,2026-11-05 23:00,Europe/Paris,"Reale Arena, Saint-Sébastien",,"Phase de ligue (J4/8). Coup d'envoi 21h00 (heure de Paris).
 📺 Diffusion : Canal+ (à confirmer)
 
@@ -5478,6 +5577,10 @@ Format : le premier à 8 manches gagne ; mixte, simples dames/messieurs puis dou
 ittf-mtwc-2026-fra-gb,approved,Tennis de table,🏓,Coupe du monde mixte : France 8-0 Grande-Bretagne,2026-11-30 12:30,2026-11-30 15:00,Europe/Paris,"Chengdu High-tech Zone Sports Center, Chengdu (Chine)",https://www.ittf.com/tournament/3378/ittf-mixed-team-world-cup-chengdu-2026-presented-by-china-telecom/,"Poule 1 (J2) — ITTF Mixed Team World Cup 2026.
 Format : le premier à 8 manches gagne ; mixte, simples dames/messieurs puis doubles. Équipe de France : F. et A. Lebrun, S. Gauzy, J.N. Yuan, P. Pavade, C. Lutz. Heure de Paris (Chengdu = +7 h).
 ✅ Résultat : Victoire 8-0",,,"30.5800,104.0600"
+skate-wood-giniaux-british-20261201,approved,Patinage artistique,⛸️,"Championnats britanniques · Wood/Giniaux (titre, seul couple senior)",2026-12-01,2026-12-06,Europe/Paris,"iceSheffield, Sheffield (Angleterre)",https://www.europeans2026.com/post/watch-every-skate-from-the-british-championships-live-on-bis-tv,"Flavien Giniaux / Zarah Wood (🇬🇧 ; Giniaux, ex-🇫🇷, patine pour la Grande-Bretagne depuis 2026).
+
+✅ Résultat : champions de Grande-Bretagne (seul couple senior engagé). Scores et dates exactes non trouvés (dates provisoires 1-6 déc.).
+📺 Diffusion : BIS TV, plateforme de streaming de British Ice Skating (en direct, tous les patinages ; abonnement/accès à vérifier).",,,
 ittf-mtwc-2026-fra-bresil,approved,Tennis de table,🏓,Coupe du monde mixte : France vs Brésil,2026-12-01 10:30,2026-12-01 13:00,Europe/Paris,"Chengdu High-tech Zone Sports Center, Chengdu (Chine)",https://www.ittf.com/tournament/3378/ittf-mixed-team-world-cup-chengdu-2026-presented-by-china-telecom/,"Poule 1 (J3) — ITTF Mixed Team World Cup 2026.
 Format : le premier à 8 manches gagne ; mixte, simples dames/messieurs puis doubles. Équipe de France : F. et A. Lebrun, S. Gauzy, J.N. Yuan, P. Pavade, C. Lutz. Heure de Paris (Chengdu = +7 h).
 ✅ Résultat : Victoire de la France (score à confirmer)",,,"30.5800,104.0600"
@@ -6106,6 +6209,9 @@ a22d427809ca3f4772b14408f436dee5@bdl-2026-2027,approved,Hockey,🏠🏒,J34 · G
 ℹ️ Horaires officiels : https://bruleursdeloups.fr/calendrier/
 ⚠️ Les horaires et dates peuvent être modifiés (diffusion TV, report). Vérifier avant de partir !
 Tags : Domicile, Hockey sur glace, Ligue Magnus",,,"45.1859,5.7360"
+skate-wood-giniaux-euro-20270127,approved,Patinage artistique,⛸️,Championnats d'Europe · couples (Wood/Giniaux si sélectionnés) — Lausanne,2027-01-27,2027-01-31,Europe/Paris,"Lausanne, Suisse",https://www.france.tv/sport/,"Flavien Giniaux / Zarah Wood (🇬🇧 ; Giniaux, ex-🇫🇷, patine pour la Grande-Bretagne depuis 2026).
+Championnats d'Europe 27-31 janv. 2027. Sélection britannique non annoncée : à confirmer ; horaires des couples non publiés.
+📺 Diffusion : France Télévisions (france.tv, France 3/France 4) pour les éditions précédentes, 2027 à confirmer ; chaîne YouTube de l'ISU ; Eurosport/Max (replays). Programme des couples non publié.",,,
 foot-ldc-2627-lens-j8-20270127,approved,Football,⚽,Liverpool – Lens – Ligue des champions (J8),2027-01-27 21:00,2027-01-27 23:00,Europe/Paris,"Anfield, Liverpool",https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--champions-league-league-phase-fixtures-and-results-by-team/,"Phase de ligue. Coup d'envoi 21h (heure de Paris).
 📺 Diffusion : Canal+ (Canal+, Canal+ Foot, Canal+ Live)",,,"53.4308,-2.9608"
 foot-ldc-2627-lille-j8-20270127,approved,Football,⚽,Roma – Lille – Ligue des champions (J8),2027-01-27 21:00,2027-01-27 23:00,Europe/Paris,"Stadio Olimpico, Rome",https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--champions-league-league-phase-fixtures-and-results-by-team/,"Phase de ligue. Coup d'envoi 21h (heure de Paris).
@@ -6424,6 +6530,9 @@ Heure de Paris, fin estimée. Horaires susceptibles d'être modifiés par l'IBU.
 biathlon-wc-2627-ost-mass-h-20270314@biathlon,approved,Biathlon,🎿🎯,Biathlon CdM · Mass start 15 km hommes — Östersund,2027-03-14 17:10,2027-03-14 18:20,Europe/Paris,Östersund (Suède),https://guide-ski.fr/calendrier-biathlon-2026-2027/,"🎿 Coupe du monde de biathlon 2026-27 — Östersund
 Mass start 15 km hommes
 Heure de Paris, fin estimée. Horaires susceptibles d'être modifiés par l'IBU. Diffusion : La Chaîne L'Équipe / Eurosport.",,,"63.1805,14.7036"
+skate-wood-giniaux-worlds-20270317,approved,Patinage artistique,⛸️,Championnats du monde · couples (Wood/Giniaux si sélectionnés) — Tampere,2027-03-17,2027-03-21,Europe/Paris,"Tampere, Finlande",https://www.isu-skating.com/figure-skating/events/eventdetail/isu-world-championships-2027/,"Flavien Giniaux / Zarah Wood (🇬🇧 ; Giniaux, ex-🇫🇷, patine pour la Grande-Bretagne depuis 2026).
+Mondiaux 17-21 mars 2027. Minimums techniques mondiaux pas encore obtenus (selon le suivi des fans) et sélection non annoncée : à confirmer.
+📺 Diffusion : chaîne YouTube de l'ISU ; chaînes régionales (France : Eurosport / france.tv, à confirmer). Programme court couples le mercredi 17 mars.",,,
 biathlon-wc-2627-osl-sprint-h-20270318@biathlon,approved,Biathlon,🎿🎯,Biathlon CdM · Sprint 10 km hommes — Oslo Holmenkollen,2027-03-18 16:30,2027-03-18 17:45,Europe/Paris,Oslo Holmenkollen (Norvège),https://guide-ski.fr/calendrier-biathlon-2026-2027/,"🎿 Coupe du monde de biathlon 2026-27 — Oslo Holmenkollen
 Sprint 10 km hommes
 Heure de Paris, fin estimée. Horaires susceptibles d'être modifiés par l'IBU. Diffusion : La Chaîne L'Équipe / Eurosport.",,,"59.9638,10.6678"
@@ -6713,6 +6822,7 @@ Horaires des courses non publiés (à confirmer). Diffusion : à confirmer.",,,"
 mxgp2027-r14@motos,approved,Moto,🏍️,MXGP 2027 – GP Flandres (manche 14/20),2027-08-01 12:05,2027-08-01 16:45,Europe/Paris,Lommel (Belgique),,"Courses du dimanche : MX2 manche 1 ~12h05, MXGP manche 1 ~13h05, MX2 manche 2 ~15h00, MXGP manche 2 ~16h00 (heure de Paris, d'après le format 2026 ; horaires 2027 à confirmer). Diffusion : MXGP-TV (streaming) ; chaîne TV française à confirmer.",,,"51.2307,5.3136"
 utmb-ws-2027-kat100,approved,Athlétisme,🏔️🏃,KAT100 by UTMB (UTMB World Series),2027-08-05,2027-08-07,Europe/Paris,Autriche,https://www.utmb.es/fr/utmb-2027,"Étape UTMB World Series 2027 · Autriche. Dates du calendrier officiel (consulté le 20 novembre 2026), à confirmer. Plusieurs distances sur le week-end ; l'épreuve reine est généralement la plus longue.",,,
 mxgp2027-r15@motos,approved,Moto,🏍️,MXGP 2027 – GP Suède (manche 15/20),2027-08-15 12:05,2027-08-15 16:45,Europe/Paris,Uddevalla (Suède),,"Courses du dimanche : MX2 manche 1 ~12h05, MXGP manche 1 ~13h05, MX2 manche 2 ~15h00, MXGP manche 2 ~16h00 (heure de Paris, d'après le format 2026 ; horaires 2027 à confirmer). Diffusion : MXGP-TV (streaming) ; chaîne TV française à confirmer.",,,"58.3498,11.9424"
+volley-wc27-f-poule-c-20270820,approved,Volley,🏐,"Coupe du monde féminine 2027 · France en poule C (Turquie, Rép. dominicaine, Égypte)",2027-08-20,2027-08-25,Europe/Paris,"Centre Videotron, Québec (Canada)",,"Coupe du monde féminine FIVB, 20 août - 5 sept. 2027 (États-Unis et Canada). La France est dans la poule C avec la Turquie, la République dominicaine et l'Égypte (poule jouée à Québec). Dates et heures des matchs à confirmer : placé sur la fenêtre de poule supposée. Les 2 premiers de chaque poule vont en 8es.",,,
 uci-dh27-r06-len-q@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.6 Qualif — Suisse 🇨🇭 Lenzerheide,2027-08-21 13:00,2027-08-21 14:30,Europe/Paris,"Lenzerheide, Grisons, Suisse",,"UCI MTB Downhill World Cup 2027 — Manche 6/8 Lieu : Lenzerheide, Grisons, Suisse. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). ⏱ QUALIFICATIONS (heure estimée d'après 2026).",,,"46.7333,9.5583"
 utmb-mb-2027-mcc,approved,Athlétisme,🏔️🏃,HOKA UTMB Mont-Blanc 2027 – MCC,2027-08-22,2027-08-22,Europe/Paris,Chamonix-Mont-Blanc (France),https://reference-trail.fr/utmb-2027-nouvelles-dates-du-22-au-28-aout-lutmb-part-le-mercredi/,Départ le dimanche 22 août. Semaine du 22 au 28 août 2027. Horaire exact à confirmer.,,,"45.9237,6.8694"
 utmb-mb-2027-ptl,approved,Athlétisme,🏔️🏃,HOKA UTMB Mont-Blanc 2027 – PTL (course par équipes),2027-08-22,2027-08-28,Europe/Paris,Chamonix-Mont-Blanc (France),https://reference-trail.fr/utmb-2027-nouvelles-dates-du-22-au-28-aout-lutmb-part-le-mercredi/,"Départ le dimanche 22 août, arrivée jusqu'au 28. Semaine du 22 au 28 août 2027. Horaire exact à confirmer.",,,"45.9237,6.8694"
@@ -6736,6 +6846,7 @@ Week-end du vendredi au dimanche, avec WorldSSP. Calendrier provisoire publié l
 Manche française.
 Horaires des courses non publiés (à confirmer). Diffusion : à confirmer.",,,"46.8642,3.1633"
 mxgp2027-r17@motos,approved,Moto,🏍️,MXGP 2027 – GP Turquie (manche 17/20),2027-09-05,2027-09-05,Europe/Paris,Afyonkarahisar (Turquie),,"Horaires locaux non publiés, à confirmer (courses le dimanche). Diffusion : MXGP-TV (streaming) ; chaîne TV française à confirmer.",,,"38.7507,30.5567"
+volley-wc27-m-20270909,approved,Volley,🏐,Coupe du monde masculine 2027 · Pologne (France qualifiée),2027-09-09,2027-09-26,Europe/Paris,Pologne,,"Coupe du monde masculine FIVB, 9-26 sept. 2027 en Pologne. Poule et calendrier de la France à confirmer.",,,
 athle-wch-2027-beijing,approved,Athlétisme,🏃🏆,Championnats du monde d'athlétisme – Pékin,2027-09-10,2027-09-20,Europe/Paris,Pékin (Chine),https://en.wikipedia.org/wiki/2027_World_Athletics_Championships,Du 10 au 19 septembre 2027. Programme horaire publié le 12 novembre 2026.,,,"39.9042,116.4074"
 uci-dh27-r07-vds-q@ucimtb,approved,Cyclisme,🚵,UCI DH Rd.7 Qualif — Italie 🇮🇹 Val di Sole,2027-09-11 13:00,2027-09-11 14:30,Europe/Paris,"Val di Sole, Trentin, Italie",,"UCI MTB Downhill World Cup 2027 — Manche 7/8 Lieu : Val di Sole, Trentin, Italie. Horaires à confirmer. Diffusion : à confirmer (Red Bull TV / WBD / Eurosport). ⏱ QUALIFICATIONS (heure estimée d'après 2026).",,,"46.3333,10.8667"
 wec2027-austin@endurance,approved,Auto,🏎️,WEC – Lone Star Le Mans (Auto),2027-09-12,2027-09-12,America/Chicago,"Circuit of The Americas, Austin",,"FIA WEC 2027 – Manche 7/9
